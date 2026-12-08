@@ -25,3 +25,6 @@ tools/cloudflared*.exe
 .idea/
 Thumbs.db
 Desktop.ini
+
+# Tarayıcı otomasyonu geçici çıktıları
+.playwright-mcp/

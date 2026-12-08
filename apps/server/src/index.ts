@@ -1,5 +1,6 @@
 import { readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { loadEnvFile } from 'node:process';
 
 import { buildAdminServer } from './app/admin-server.js';
 import { buildPublicServer } from './app/public-server.js';
@@ -9,11 +10,17 @@ import { wireStateToHub } from './realtime/wire.js';
 import { AppState } from './state/app-state.js';
 import { createAppStorage } from './storage/repositories.js';
 import { TikTokConnectionManager } from './tiktok/connection-manager.js';
+import { TikLiveProvider } from './tiktok/tiklive-connector.js';
 import { TokioConnectorProvider } from './tiktok/tokio-connector.js';
 import { CloudflareTunnel } from './tunnel/cloudflare-tunnel.js';
 import { acquireInstanceLock, InstanceLockError } from './util/single-instance-lock.js';
 
 async function main(): Promise<void> {
+  try {
+    loadEnvFile();
+  } catch {
+    // .env yoksa ortam değişkenleriyle devam et.
+  }
   const config = loadConfig();
   const storage = await createAppStorage(config.dataDir);
 
@@ -70,13 +77,15 @@ async function main(): Promise<void> {
   // Bağlantı yalnızca admin panelinden açık bir istek gelince kurulur.
   const tiktok = new TikTokConnectionManager({
     createProvider: ({ onGift, onStatus, onMetric }) =>
-      new TokioConnectorProvider({
-        apiKey: config.eulerApiKey,
-        reconnectResume: config.tiktokReconnectResume,
-        onGift,
-        onStatus,
-        onMetric,
-      }),
+      config.tiktokProvider === 'tiklive'
+        ? new TikLiveProvider({ onGift, onStatus, onMetric, ttwid: config.tiktokTtwid })
+        : new TokioConnectorProvider({
+            apiKey: config.eulerApiKey,
+            reconnectResume: config.tiktokReconnectResume,
+            onGift,
+            onStatus,
+            onMetric,
+          }),
     onStatus: (status) => state.setConnectionStatus(status),
     onMetrics: (metrics) => state.setConnectionMetrics(metrics),
     onGift: (gift) => {

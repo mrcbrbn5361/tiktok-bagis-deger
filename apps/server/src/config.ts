@@ -16,6 +16,16 @@ export interface ServerConfig {
   readonly adminDistDir: string;
   readonly overlayDistDir: string;
   readonly allowTestEvents: boolean;
+  /**
+   * TikTok LIVE bağlantısını sağlayan istemci. `tiklive` üçüncü taraf imzalama
+   * servisi kullanmaz; `tokio-connector` Euler Stream tabanlıdır.
+   */
+  readonly tiktokProvider: 'tiklive' | 'tokio-connector';
+  /**
+   * Tarayıcıdan alınmış anonim `ttwid` çerezi. TikTok bazı ağlarda çerezi
+   * vermediğinde tiklive bağlantısına enjekte edilir.
+   */
+  readonly tiktokTtwid?: string;
   /** Euler Stream API anahtarı; yoksa anonim (ücretsiz) limitler geçerlidir. */
   readonly eulerApiKey?: string;
   /**
@@ -52,8 +62,14 @@ function parseOptionalBoolean(raw: string | undefined, label: string): boolean |
   throw new Error(`${label} true/false (veya 1/0) olmalı: ${raw}`);
 }
 
+function parseProvider(raw: string | undefined): 'tiklive' | 'tokio-connector' {
+  if (raw === undefined || raw === '') return 'tiklive';
+  const value = raw.trim().toLowerCase();
+  if (value === 'tiklive' || value === 'tokio-connector') return value;
+  throw new Error(`TIKTOK_PROVIDER tiklive veya tokio-connector olmalı: ${raw}`);
+}
+
 export function loadConfig(env: NodeJS.ProcessEnv = process.env): ServerConfig {
-  const root = process.cwd();
   const adminPort = parsePort(env.ADMIN_PORT, 8787, 'ADMIN_PORT');
   const publicPort = parsePort(env.PUBLIC_PORT, 8788, 'PUBLIC_PORT');
 
@@ -74,10 +90,12 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): ServerConfig {
     publicHost: LOOPBACK_HOST,
     publicPort,
     overlayToken: parseToken(env.OVERLAY_TOKEN),
-    dataDir: resolve(env.DATA_DIR ?? join(root, 'data')),
-    adminDistDir: resolve(env.ADMIN_DIST_DIR ?? join(root, 'apps/admin/dist')),
-    overlayDistDir: resolve(env.OVERLAY_DIST_DIR ?? join(root, 'apps/overlay/dist')),
+    dataDir: resolve(env.DATA_DIR ?? join(projectRoot, 'data')),
+    adminDistDir: resolve(env.ADMIN_DIST_DIR ?? join(projectRoot, 'apps/admin/dist')),
+    overlayDistDir: resolve(env.OVERLAY_DIST_DIR ?? join(projectRoot, 'apps/overlay/dist')),
     allowTestEvents: env.ALLOW_TEST_EVENTS !== 'false',
+    tiktokProvider: parseProvider(env.TIKTOK_PROVIDER),
+    tiktokTtwid: env.TIKTOK_TTWID?.trim() || undefined,
     eulerApiKey: env.EULER_API_KEY?.trim() || undefined,
     tiktokReconnectResume: parseOptionalBoolean(
       env.TIKTOK_RECONNECT_RESUME,

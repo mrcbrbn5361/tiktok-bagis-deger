@@ -1,6 +1,6 @@
 import type { TikTokConnectionStatus } from '@tiktok-gift-counter/shared';
 
-export type TikTokProviderId = 'tokio-connector' | 'tiktok-live-connector';
+export type TikTokProviderId = 'tokio-connector' | 'tiktok-live-connector' | 'tiklive';
 
 /**
  * FAZ 3'te @tokioapp/connector (birincil) ve tiktok-live-connector (yedek)

@@ -1,6 +1,6 @@
 {
   "name": "@tiktok-gift-counter/server",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -15,7 +15,9 @@
     "@fastify/websocket": "^11.3.8",
     "@tiktok-gift-counter/shared": "*",
     "@tokioapp/connector": "^0.2.2",
+    "effect": "^4.2.1",
     "fastify": "^5.12.8",
+    "tiklive": "^0.6.0",
     "ws": "^8.23.1"
   },
   "devDependencies": {
