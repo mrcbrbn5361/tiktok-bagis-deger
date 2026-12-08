@@ -1,0 +1,27 @@
+# Bağımlılıklar
+node_modules/
+
+# Derleme çıktıları
+dist/
+*.tsbuildinfo
+
+# Çalışma zamanı verileri (yerel JSON depolama)
+data/
+logs/
+
+# Test geçici dosyaları
+tests/.tmp/
+
+# İndirilen ikili dosyalar (cloudflared)
+tools/cloudflared*.exe
+
+# Ortam ve sırlar
+.env
+.env.*
+!.env.example
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

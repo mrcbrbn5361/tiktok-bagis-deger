@@ -1,0 +1,5168 @@
+{
+  "meta": {
+    "source": "https://streamember.com/tr/tiktok/hediyeler/ (jeton listesi) + kullanıcı tarafından verilen oran (2026-12-08)",
+    "fetchedAt": "2026-12-08T08:13:11.294Z",
+    "assumptions": {
+      "model": "creator_gross_estimate_before_agency_tax",
+      "tlPerCoin": 0.2548,
+      "kurusPerCoin": 25.480000000000004,
+      "formula": "kazanc_kurus = round(jeton * 25.48)",
+      "notes": "1 jeton = 1 elmas, 1 elmas ≈ 0.005 USD varsayımıyla; ajans payı ve vergi öncesi tahmini. Kur/komisyon/zamana göre değişebilir. Sistem fiyatı giftId ile eşler; bu listede giftId yok. data/ kayıtlarına yazılmadı."
+    },
+    "count": 736
+  },
+  "items": [
+    {
+      "name": "Umut Kırıntısı",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/a-shard-of-hope/"
+    },
+    {
+      "name": "Doğum günü pastası",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/birthday-cake/"
+    },
+    {
+      "name": "Öpücük atmak",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/blow-a-kiss/"
+    },
+    {
+      "name": "Mavi Şimşek",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/blue-lightning/"
+    },
+    {
+      "name": "Pasta Dilimi",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/cake-slice/"
+    },
+    {
+      "name": "Alkış",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/clap-clap/"
+    },
+    {
+      "name": "Kulüp Tezahüratı",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/club-cheers/"
+    },
+    {
+      "name": "coldy",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/coldy/"
+    },
+    {
+      "name": "Topluluk Kalbi",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/community-heart/"
+    },
+    {
+      "name": "Serbest stil",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/freestyle-1/"
+    },
+    {
+      "name": "GAME Queen",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/game-queen/"
+    },
+    {
+      "name": "GG",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/gg/"
+    },
+    {
+      "name": "Lazer Çubuğu",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/glow-stick/"
+    },
+    {
+      "name": "Popüler Ol",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/go-popular/"
+    },
+    {
+      "name": "Aferin",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/good-job/"
+    },
+    {
+      "name": "Cadılar Bayramı havası",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/halloween-mood/"
+    },
+    {
+      "name": "Kalp",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-1/"
+    },
+    {
+      "name": "Sıcak Hava Balonu",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/hot-air-balloon-1/"
+    },
+    {
+      "name": "Dondurma Külahı",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/ice-cream-cone/"
+    },
+    {
+      "name": "Suudi Arabistan Sevgisi",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-ksa/"
+    },
+    {
+      "name": "Seni seviyorum",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-you-1/"
+    },
+    {
+      "name": "LUVE Desteği",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/luve-cheer/"
+    },
+    {
+      "name": "LUVX Desteği",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/luvx-cheer/"
+    },
+    {
+      "name": "Mate Melodisi",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/mate-melody/"
+    },
+    {
+      "name": "Müzik Albümü",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/music-album/"
+    },
+    {
+      "name": "Music on Stage",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/music-on-stage/"
+    },
+    {
+      "name": "İlk Gülüm",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/my-first-rose/"
+    },
+    {
+      "name": "Eskiler",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/oldies/"
+    },
+    {
+      "name": "Parlıyorsun!",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/parliyorsun/"
+    },
+    {
+      "name": "Pop",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/pop/"
+    },
+    {
+      "name": "Kırmızı Şimşek",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/red-lightning-1/"
+    },
+    {
+      "name": "Gül",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/rose/"
+    },
+    {
+      "name": "Deniz Kabuğu",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/sea-shell/"
+    },
+    {
+      "name": "Sen Nông Trại",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/sen-nong-trai/"
+    },
+    {
+      "name": "Denizyıldızı",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/starfish/"
+    },
+    {
+      "name": "Süper",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/thumbs-up/"
+    },
+    {
+      "name": "TikTok",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok/"
+    },
+    {
+      "name": "Hazine Yoncası",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/treasure-clover/"
+    },
+    {
+      "name": "Lale",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/tulip/"
+    },
+    {
+      "name": "Karşılama Kahvesi",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/welcome-dallah/"
+    },
+    {
+      "name": "Rüzgâr gülü",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/windvane/"
+    },
+    {
+      "name": "Göz Kırpma Büyüsü",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/wink-charm/"
+    },
+    {
+      "name": "Göz kırpma",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/wink-wink/"
+    },
+    {
+      "name": "Sarı Şimşek",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/yellow-lightning/"
+    },
+    {
+      "name": "Süpersin",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/youre-awesome/"
+    },
+    {
+      "name": "蟹黄宝",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/gift-1393359/"
+    },
+    {
+      "name": "Beni Sev",
+      "coins": 1,
+      "estimatedNetKurus": 25,
+      "estimatedNetTl": 0.25,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-me/"
+    },
+    {
+      "name": "Baklava",
+      "coins": 2,
+      "estimatedNetKurus": 51,
+      "estimatedNetTl": 0.51,
+      "sourceSlug": "/tr/tiktok/hediyeler/baklava/"
+    },
+    {
+      "name": "Ekip Bilekliği",
+      "coins": 2,
+      "estimatedNetKurus": 51,
+      "estimatedNetTl": 0.51,
+      "sourceSlug": "/tr/tiktok/hediyeler/team-bracelet/"
+    },
+    {
+      "name": "Blue Bead",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/blue-bead/"
+    },
+    {
+      "name": "Kahverengi Pati",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/brown-paw/"
+    },
+    {
+      "name": "\"Bir Daha\" Bileti",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/encore-ticket/"
+    },
+    {
+      "name": "Tahliye",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/evacuate/"
+    },
+    {
+      "name": "Finger Heart",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/finger-heart/"
+    },
+    {
+      "name": "Dondurma",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/ice-cream/"
+    },
+    {
+      "name": "Aşk Kokusu",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-in-scent/"
+    },
+    {
+      "name": "İsimle selamlama",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/name-shoutout/"
+    },
+    {
+      "name": "Tamam",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/okay/"
+    },
+    {
+      "name": "Aşırı tepki",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/overreact/"
+    },
+    {
+      "name": "Şeftali",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/peach/"
+    },
+    {
+      "name": "Dönen Top",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/spinning-soccer/"
+    },
+    {
+      "name": "Türk kahvesi",
+      "coins": 5,
+      "estimatedNetKurus": 127,
+      "estimatedNetTl": 1.27,
+      "sourceSlug": "/tr/tiktok/hediyeler/turkish-coffee/"
+    },
+    {
+      "name": "İlahi Parmaklar",
+      "coins": 6,
+      "estimatedNetKurus": 153,
+      "estimatedNetTl": 1.53,
+      "sourceSlug": "/tr/tiktok/hediyeler/divine-fingers/"
+    },
+    {
+      "name": "Neşelen",
+      "coins": 9,
+      "estimatedNetKurus": 229,
+      "estimatedNetTl": 2.29,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheer-you-up/"
+    },
+    {
+      "name": "Kulüp Gücü",
+      "coins": 9,
+      "estimatedNetKurus": 229,
+      "estimatedNetTl": 2.29,
+      "sourceSlug": "/tr/tiktok/hediyeler/club-power/"
+    },
+    {
+      "name": "Süper Popüler",
+      "coins": 9,
+      "estimatedNetKurus": 229,
+      "estimatedNetTl": 2.29,
+      "sourceSlug": "/tr/tiktok/hediyeler/super-popular/"
+    },
+    {
+      "name": "Muz Kabuğu",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/banana-peel/"
+    },
+    {
+      "name": "Siyah Pati",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/black-paw/"
+    },
+    {
+      "name": "Cesaret iksiri",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/courage-potion/"
+    },
+    {
+      "name": "DJ Plağı",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/dj-vinyl/"
+    },
+    {
+      "name": "Filtre Kahve",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/drip-brewing/"
+    },
+    {
+      "name": "Kızarmış Tavuk",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/fried-chicken/"
+    },
+    {
+      "name": "Dostluk Kolyesi",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/friendship-necklace/"
+    },
+    {
+      "name": "Kalp",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-10/"
+    },
+    {
+      "name": "Sevgi Dolu Bakış",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-gaze/"
+    },
+    {
+      "name": "Gördüğümü Beğendim",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/i-like-what-i-see/"
+    },
+    {
+      "name": "I'm Yours",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/im-yours/"
+    },
+    {
+      "name": "Mahrem Yakınlık",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/intimacy/"
+    },
+    {
+      "name": "Yolculuk Bileti",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/journey-pass/"
+    },
+    {
+      "name": "LIVE Ranking Ticket",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-ranking-ticket/"
+    },
+    {
+      "name": "Şanslı Domuzcuk",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/lucky-pig/"
+    },
+    {
+      "name": "Sihirli Tüy",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-feather/"
+    },
+    {
+      "name": "Yok Artık",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/mind-blown/"
+    },
+    {
+      "name": "Etli Pirinç Kâsesi",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/pork-rice-bowl/"
+    },
+    {
+      "name": "Rosa",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/rosa/"
+    },
+    {
+      "name": "Yonca",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/shamrock/"
+    },
+    {
+      "name": "Ağır çekim",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/slow-motion/"
+    },
+    {
+      "name": "CANLI Yayın Şarkıları",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/songs-of-live/"
+    },
+    {
+      "name": "Sincap",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/squirrel/"
+    },
+    {
+      "name": "Stil Dokunuşu",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/style-me-up/"
+    },
+    {
+      "name": "Hazine Anahtarı",
+      "coins": 10,
+      "estimatedNetKurus": 255,
+      "estimatedNetTl": 2.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/treasures-key/"
+    },
+    {
+      "name": "Bravo!",
+      "coins": 15,
+      "estimatedNetKurus": 382,
+      "estimatedNetTl": 3.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/bravo/"
+    },
+    {
+      "name": "Yıldızıma Tebrikler",
+      "coins": 15,
+      "estimatedNetKurus": 382,
+      "estimatedNetTl": 3.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/kudos-for-my-star/"
+    },
+    {
+      "name": "Şarkı Sözü Postası",
+      "coins": 15,
+      "estimatedNetKurus": 382,
+      "estimatedNetTl": 3.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/lyric-mail/"
+    },
+    {
+      "name": "Buket",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/bouquet-20/"
+    },
+    {
+      "name": "Keçi Sokak Müzisyeni",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/g-o-a-t-busker/"
+    },
+    {
+      "name": "little kisses",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/little-kisses/"
+    },
+    {
+      "name": "Mantar",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/mushroom/"
+    },
+    {
+      "name": "Parfüm",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/perfume/"
+    },
+    {
+      "name": "Trafik Konisi",
+      "coins": 20,
+      "estimatedNetKurus": 510,
+      "estimatedNetTl": 5.1,
+      "sourceSlug": "/tr/tiktok/hediyeler/traffic-cone/"
+    },
+    {
+      "name": "Çiçek demeti",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/bouquet-flower/"
+    },
+    {
+      "name": "Köpüklü Çay",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/bubble-tea/"
+    },
+    {
+      "name": "Donat",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/doughnut/"
+    },
+    {
+      "name": "Enerji Kapsülü",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/energy-capsule/"
+    },
+    {
+      "name": "Enerji Damlası",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/energy-drop/"
+    },
+    {
+      "name": "Sıcak Kakao",
+      "coins": 30,
+      "estimatedNetKurus": 764,
+      "estimatedNetTl": 7.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/warm-cocoa/"
+    },
+    {
+      "name": "Çay",
+      "coins": 50,
+      "estimatedNetKurus": 1274,
+      "estimatedNetTl": 12.74,
+      "sourceSlug": "/tr/tiktok/hediyeler/tea/"
+    },
+    {
+      "name": "Tek Vuruş",
+      "coins": 70,
+      "estimatedNetKurus": 1784,
+      "estimatedNetTl": 17.84,
+      "sourceSlug": "/tr/tiktok/hediyeler/single-strike/"
+    },
+    {
+      "name": "Kelebek",
+      "coins": 88,
+      "estimatedNetKurus": 2242,
+      "estimatedNetTl": 22.42,
+      "sourceSlug": "/tr/tiktok/hediyeler/butterfly/"
+    },
+    {
+      "name": "Harika",
+      "coins": 88,
+      "estimatedNetKurus": 2242,
+      "estimatedNetTl": 22.42,
+      "sourceSlug": "/tr/tiktok/hediyeler/harika/"
+    },
+    {
+      "name": "Takoyaki",
+      "coins": 88,
+      "estimatedNetKurus": 2242,
+      "estimatedNetTl": 22.42,
+      "sourceSlug": "/tr/tiktok/hediyeler/takoyaki/"
+    },
+    {
+      "name": "Aile",
+      "coins": 90,
+      "estimatedNetKurus": 2293,
+      "estimatedNetTl": 22.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/family/"
+    },
+    {
+      "name": "Melodi Çiçeği",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/bloom-melody/"
+    },
+    {
+      "name": "Yükselen Yıldız",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/breakthrough-star/"
+    },
+    {
+      "name": "Quena Esintisi",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/breeze-quena/"
+    },
+    {
+      "name": "Sakız",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/bubble-gum/"
+    },
+    {
+      "name": "Şeker Patlaması",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/candy-blast/"
+    },
+    {
+      "name": "Şapka",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/cap/"
+    },
+    {
+      "name": "Cazibe Yayı",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/charmer-bow/"
+    },
+    {
+      "name": "Kulüp Zaferi",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/club-victory/"
+    },
+    {
+      "name": "İnek Kaçırma",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/cow-napping/"
+    },
+    {
+      "name": "Aşk Yayı",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/cupids-bow/"
+    },
+    {
+      "name": "Lanetli Şut",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/cursed-kick/"
+    },
+    {
+      "name": "Fiesta Akordeonu",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/fiesta-accordion/"
+    },
+    {
+      "name": "Selamlaşan Kalp",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/greeting-heart/"
+    },
+    {
+      "name": "Groove Gitar",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/groove-guitar/"
+    },
+    {
+      "name": "Şapka ve Bıyık",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/hat-and-mustache/"
+    },
+    {
+      "name": "İyileştirici Sape",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/healing-sape/"
+    },
+    {
+      "name": "Kalp Suudi Arabistan",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-ksa/"
+    },
+    {
+      "name": "Seviye Atlama Kıvılcımları",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/level-up-sparks/"
+    },
+    {
+      "name": "Köpük Tabancası",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/like-pop/"
+    },
+    {
+      "name": "Küçük Taç",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/little-crown/"
+    },
+    {
+      "name": "Minik Kanat",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/little-wing/"
+    },
+    {
+      "name": "Aşk Boyası",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-painting/"
+    },
+    {
+      "name": "Aşkın İşareti",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/mark-of-love/"
+    },
+    {
+      "name": "Kâğıttan Turna",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/paper-crane/"
+    },
+    {
+      "name": "İnci Melodileri",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/pearl-chime/"
+    },
+    {
+      "name": "Şarkı Söyleyen Mantar",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/singing-mushroom/"
+    },
+    {
+      "name": "Dengeleyici",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/stabilizer/"
+    },
+    {
+      "name": "Dondurma Kâsesi",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/sundae-bowl/"
+    },
+    {
+      "name": "Sarsıntı",
+      "coins": 99,
+      "estimatedNetKurus": 2523,
+      "estimatedNetTl": 25.23,
+      "sourceSlug": "/tr/tiktok/hediyeler/wobbler/"
+    },
+    {
+      "name": "Balon Hediye Kutusu",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/balloon-gift-box/"
+    },
+    {
+      "name": "Buket",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/bouquet-100/"
+    },
+    {
+      "name": "Pudra",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/compact/"
+    },
+    {
+      "name": "Konfeti",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/confetti/"
+    },
+    {
+      "name": "Oyun Kumandası",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/game-controller/"
+    },
+    {
+      "name": "Hazine Kapısı",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/gate-to-treasure/"
+    },
+    {
+      "name": "Elle Kalp",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/hand-heart/"
+    },
+    {
+      "name": "Dünyalımı Sev",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-my-earthling/"
+    },
+    {
+      "name": "Harika Konfeti",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/marvelous-confetti/"
+    },
+    {
+      "name": "Maç Asası",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/match-wand/"
+    },
+    {
+      "name": "Küçük Yıldız",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/mini-star/"
+    },
+    {
+      "name": "Mishka Bear",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/mishka-bear/"
+    },
+    {
+      "name": "Güç Çipi",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/power-chip/"
+    },
+    {
+      "name": "Tombul Pirinç Tavşanı",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/rice-chubby-bunny/"
+    },
+    {
+      "name": "Scooter",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/scooter/"
+    },
+    {
+      "name": "Kabuk Enerjisi",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/shell-energy/"
+    },
+    {
+      "name": "Şarkı Sihri",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/singing-magic/"
+    },
+    {
+      "name": "Ahşap Kutu",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/wooden-box/"
+    },
+    {
+      "name": "Ahşap Olta",
+      "coins": 100,
+      "estimatedNetKurus": 2548,
+      "estimatedNetTl": 25.48,
+      "sourceSlug": "/tr/tiktok/hediyeler/wooden-rod/"
+    },
+    {
+      "name": "Crosette Havai Fişek",
+      "coins": 129,
+      "estimatedNetKurus": 3287,
+      "estimatedNetTl": 32.87,
+      "sourceSlug": "/tr/tiktok/hediyeler/crossette-firework/"
+    },
+    {
+      "name": "Kalp Şeklinde Balonlar",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/balloon-crown/"
+    },
+    {
+      "name": "Büyük Sesleniş",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/big-shout-out/"
+    },
+    {
+      "name": "Fiyonk",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/bowknot/"
+    },
+    {
+      "name": "Tırtıllı Kaos",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/caterpillar-chaos/"
+    },
+    {
+      "name": "Catrina",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/catrina/"
+    },
+    {
+      "name": "Sohbet ve Patlamış Mısır",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/chatting-popcorn/"
+    },
+    {
+      "name": "Peri Saklanıyor",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/fairy-hide/"
+    },
+    {
+      "name": "Tüylü Taç",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/feather-tiara/"
+    },
+    {
+      "name": "Kurbağa Şefi",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/frog-conductor/"
+    },
+    {
+      "name": "Ritmik Klarnet",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/groove-clarinet/"
+    },
+    {
+      "name": "Aşk Gözlüğü",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-glasses/"
+    },
+    {
+      "name": "Gizemli Maske",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/masquerade-149/"
+    },
+    {
+      "name": "Mistik Ney",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/mystic-ney/"
+    },
+    {
+      "name": "Çılgın Salyangoz",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/raving-snail/"
+    },
+    {
+      "name": "Tempo Flüt",
+      "coins": 149,
+      "estimatedNetKurus": 3797,
+      "estimatedNetTl": 37.97,
+      "sourceSlug": "/tr/tiktok/hediyeler/tempo-flute/"
+    },
+    {
+      "name": "Gezi Bisikleti",
+      "coins": 150,
+      "estimatedNetKurus": 3822,
+      "estimatedNetTl": 38.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/cruiser/"
+    },
+    {
+      "name": "Öpücük",
+      "coins": 150,
+      "estimatedNetKurus": 3822,
+      "estimatedNetTl": 38.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/kiss/"
+    },
+    {
+      "name": "Balon Balığı",
+      "coins": 150,
+      "estimatedNetKurus": 3822,
+      "estimatedNetTl": 38.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/puffer-fish/"
+    },
+    {
+      "name": "Sceptre",
+      "coins": 150,
+      "estimatedNetKurus": 3822,
+      "estimatedNetTl": 38.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/sceptre/"
+    },
+    {
+      "name": "Hasat Şarkısı",
+      "coins": 150,
+      "estimatedNetKurus": 3822,
+      "estimatedNetTl": 38.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/song-of-harvest/"
+    },
+    {
+      "name": "Darbe",
+      "coins": 153,
+      "estimatedNetKurus": 3898,
+      "estimatedNetTl": 38.98,
+      "sourceSlug": "/tr/tiktok/hediyeler/bruiser/"
+    },
+    {
+      "name": "Çiçekli Trompet",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/bloom-brass/"
+    },
+    {
+      "name": "Baloncukları Üfle",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/blow-bubbles/"
+    },
+    {
+      "name": "Köpük Baloncuk",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/blowing-bubbles/"
+    },
+    {
+      "name": "Tezahürat",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheer-for-you/"
+    },
+    {
+      "name": "Tezahürat Yapan Yengeç",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheering-crab/"
+    },
+    {
+      "name": "Minik Kuştan Öpücükler",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/chirpy-kisses/"
+    },
+    {
+      "name": "Hindistan Cevizi Suyu",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/coconut-juice/"
+    },
+    {
+      "name": "Hindistan Cevizi Ağacı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/coconut-tree/"
+    },
+    {
+      "name": "Kahve Sihri",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/coffee-magic/"
+    },
+    {
+      "name": "Taç",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/crown/"
+    },
+    {
+      "name": "Dans Eden Eller",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/dancing-hands/"
+    },
+    {
+      "name": "hayran kedi",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/fan-cat/"
+    },
+    {
+      "name": "Yüzen Ahtapot",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/floating-octopus/"
+    },
+    {
+      "name": "Çiçek Tacı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/flower-headband/"
+    },
+    {
+      "name": "Orman Başlangıçları",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/forest-beginnings/"
+    },
+    {
+      "name": "Çiçekten Taç",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/garland-headpiece/"
+    },
+    {
+      "name": "Dişli",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/gear/"
+    },
+    {
+      "name": "Kaleci Kurtarışı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/goalkeeper-save/"
+    },
+    {
+      "name": "Kalpten Şapka",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-hood/"
+    },
+    {
+      "name": "Kalpler",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/hearts/"
+    },
+    {
+      "name": "Şakacı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/joker-ball/"
+    },
+    {
+      "name": "Tatlı Gülümseme",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/juicy-smile/"
+    },
+    {
+      "name": "Aşk Yağmuru",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-rain/"
+    },
+    {
+      "name": "Seni Seviyorum",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-you-199/"
+    },
+    {
+      "name": "Meerkat",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/meerkat/"
+    },
+    {
+      "name": "Kavun Suyu",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/melon-juice/"
+    },
+    {
+      "name": "Mistik Pan Kavalı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/mystic-panpipes/"
+    },
+    {
+      "name": "Gece Yıldızı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/night-star/"
+    },
+    {
+      "name": "Panda Tırmanışı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/panda-climb/"
+    },
+    {
+      "name": "Parti Midillisi",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/party-pony/"
+    },
+    {
+      "name": "Ritim Robotu",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/rhythm-bot/"
+    },
+    {
+      "name": "Rose el yapımı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/rose-hand/"
+    },
+    {
+      "name": "Shiba Inu",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/shiba-inu/"
+    },
+    {
+      "name": "Yan Yana",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/side-by-side/"
+    },
+    {
+      "name": "Gülümseyen Latte",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/smile-latte/"
+    },
+    {
+      "name": "Buz Gibi Limonata",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/sour-buddy/"
+    },
+    {
+      "name": "Maytap",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/sparklers/"
+    },
+    {
+      "name": "Yıldız Gözlük",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/star-glasses/"
+    },
+    {
+      "name": "Valiz",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/suitcase/"
+    },
+    {
+      "name": "Güneş gözlükleri",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/sunglasses/"
+    },
+    {
+      "name": "Sahanda Yumurta",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/sunny-side-up/"
+    },
+    {
+      "name": "Mikrofona Geçin",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/take-the-mic/"
+    },
+    {
+      "name": "Konuşan Kalp Atışı",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/talking-heartbeat/"
+    },
+    {
+      "name": "Parıldayan Yıldız",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/twinkling-star/"
+    },
+    {
+      "name": "Yün Şapka",
+      "coins": 199,
+      "estimatedNetKurus": 5071,
+      "estimatedNetTl": 50.71,
+      "sourceSlug": "/tr/tiktok/hediyeler/wooly-hat/"
+    },
+    {
+      "name": "Bağlama",
+      "coins": 200,
+      "estimatedNetKurus": 5096,
+      "estimatedNetTl": 50.96,
+      "sourceSlug": "/tr/tiktok/hediyeler/baglama/"
+    },
+    {
+      "name": "Balonlar",
+      "coins": 200,
+      "estimatedNetKurus": 5096,
+      "estimatedNetTl": 50.96,
+      "sourceSlug": "/tr/tiktok/hediyeler/balloons/"
+    },
+    {
+      "name": "Dilek Olay",
+      "coins": 200,
+      "estimatedNetKurus": 5096,
+      "estimatedNetTl": 50.96,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-genie/"
+    },
+    {
+      "name": "Semsemia",
+      "coins": 200,
+      "estimatedNetKurus": 5096,
+      "estimatedNetTl": 50.96,
+      "sourceSlug": "/tr/tiktok/hediyeler/semsemia/"
+    },
+    {
+      "name": "Gül Ayı",
+      "coins": 214,
+      "estimatedNetKurus": 5453,
+      "estimatedNetTl": 54.53,
+      "sourceSlug": "/tr/tiktok/hediyeler/rose-bear/"
+    },
+    {
+      "name": "Kedi",
+      "coins": 222,
+      "estimatedNetKurus": 5657,
+      "estimatedNetTl": 56.57,
+      "sourceSlug": "/tr/tiktok/hediyeler/cat/"
+    },
+    {
+      "name": "Müziğin Enerjisi",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/amped-up/"
+    },
+    {
+      "name": "Tempolu Davul",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/blast-drum/"
+    },
+    {
+      "name": "Şeker Buketi",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/candy-bouquet-249/"
+    },
+    {
+      "name": "Neşeli Mikrofon",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheer-mic/"
+    },
+    {
+      "name": "Darbuka",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/darbuka-drum/"
+    },
+    {
+      "name": "Rüya Gibi Keman",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/dreamy-strings/"
+    },
+    {
+      "name": "Yaramaz Öcü",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/face-pulling/"
+    },
+    {
+      "name": "Orman Elfi",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/forest-elf/"
+    },
+    {
+      "name": "Dondurma Mikrofon",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/ice-cream-mic/"
+    },
+    {
+      "name": "Kuş Şarkıları",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/melodic-birds/"
+    },
+    {
+      "name": "Baloncuklar ve Kulaklık",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/music-bubbles/"
+    },
+    {
+      "name": "Ud",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/oud/"
+    },
+    {
+      "name": "Palmiye Esintisi",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/palm-breeze/"
+    },
+    {
+      "name": "Çiçekli Parti Tacı",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/party-blossom/"
+    },
+    {
+      "name": "Sıkılan Yanaklar",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/pinch-face/"
+    },
+    {
+      "name": "Şiir Notası",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/poetry-score/"
+    },
+    {
+      "name": "Şarkı Söyleyen Kurbağa",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/singing-frog/"
+    },
+    {
+      "name": "Kar Çiçeği",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/snow-bloom/"
+    },
+    {
+      "name": "Yıldız Gözlük",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/star-goggles/"
+    },
+    {
+      "name": "Sörf Yapan Penguen",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/surfing-penguin/"
+    },
+    {
+      "name": "Kalbimde Kelebekler",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/sweet-flutter/"
+    },
+    {
+      "name": "Değerli Ses",
+      "coins": 249,
+      "estimatedNetKurus": 6345,
+      "estimatedNetTl": 63.45,
+      "sourceSlug": "/tr/tiktok/hediyeler/treasured-voice/"
+    },
+    {
+      "name": "Üçlü Şimşek",
+      "coins": 289,
+      "estimatedNetKurus": 7364,
+      "estimatedNetTl": 73.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/triple-thunder/"
+    },
+    {
+      "name": "Yarasa Başlıkları",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/bat-headwear/"
+    },
+    {
+      "name": "Zil",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/bell/"
+    },
+    {
+      "name": "Boks Eldivenleri",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/boxing-gloves/"
+    },
+    {
+      "name": "Brezilya Havalı Şapka",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/brazilian-vibe-cap/"
+    },
+    {
+      "name": "Tomurcuk Kalp",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/budding-heart/"
+    },
+    {
+      "name": "Size Özel Kelebek",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/butterfly-for-you/"
+    },
+    {
+      "name": "Çello Romantizmi",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/cello-romance/"
+    },
+    {
+      "name": "Tezahürat Havlusu",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheering-towel/"
+    },
+    {
+      "name": "Haydi!",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/come-on/"
+    },
+    {
+      "name": "Corgi",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/corgi/"
+    },
+    {
+      "name": "Kristal Ayakkabı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/crystal-shoe/"
+    },
+    {
+      "name": "Daruma",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/daruma/"
+    },
+    {
+      "name": "Sana Aşık Oluyorum",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/falling-for-you/"
+    },
+    {
+      "name": "Çiçekli Lavta",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/floral-lute/"
+    },
+    {
+      "name": "Meyve Arkadaşlar",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/fruit-friends/"
+    },
+    {
+      "name": "Hamster Ol",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/go-hamster/"
+    },
+    {
+      "name": "Sevgi Tabağı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-love-plate/"
+    },
+    {
+      "name": "Rosie'nin Görünümü",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/hi-rosie/"
+    },
+    {
+      "name": "Şut Çekme Meydan Okuması",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/kicker-challenge/"
+    },
+    {
+      "name": "İş Gücü",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/labor-power/"
+    },
+    {
+      "name": "CANLI Yayın Sıralaması Tacı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-ranking-crown/"
+    },
+    {
+      "name": "LIVE Ranking Headband",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-ranking-headband/"
+    },
+    {
+      "name": "Aşk Çağrısı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-call/"
+    },
+    {
+      "name": "Melodi Gözlükleri",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/melody-glasses/"
+    },
+    {
+      "name": "Müzik Dostu",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/music-mate/"
+    },
+    {
+      "name": "Gizemli Maske",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/mysterious-mask/"
+    },
+    {
+      "name": "Yaramaz Tavuk",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/naughty-chicken/"
+    },
+    {
+      "name": "Sevimli Patiler",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/pawfect/"
+    },
+    {
+      "name": "Penguen ve Kardan Adam",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/penguin-snowpal/"
+    },
+    {
+      "name": "Sizin İçin Çalsın",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/play-for-you/"
+    },
+    {
+      "name": "Midilli Fener",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/pony-lantern/"
+    },
+    {
+      "name": "Yavru Köpekten Öpücükler",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/puppy-kisses/"
+    },
+    {
+      "name": "Ritim Tacı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/rhythm-crown/"
+    },
+    {
+      "name": "Yükselen Anahtar",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/rising-key/"
+    },
+    {
+      "name": "Rock Yıldızı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/rock-star/"
+    },
+    {
+      "name": "Acemi Kupası",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/rookies-cup/"
+    },
+    {
+      "name": "Saksafon Ritmi",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/sax-groove/"
+    },
+    {
+      "name": "Parşömen",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/scroll/"
+    },
+    {
+      "name": "Ağda örümcek",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/spider-on-web/"
+    },
+    {
+      "name": "İlkbahar Filizi",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/spring-sprout/"
+    },
+    {
+      "name": "Yıldız Işığı Pusulası",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/starlight-compass/"
+    },
+    {
+      "name": "Hareketli Çello",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/swing-cello/"
+    },
+    {
+      "name": "TikTok Tacı",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-crown/"
+    },
+    {
+      "name": "Tropik Maske",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/tropical-mask/"
+    },
+    {
+      "name": "Birleşen Kalp",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/united-heart/"
+    },
+    {
+      "name": "Uyanık Marşmelov",
+      "coins": 299,
+      "estimatedNetKurus": 7619,
+      "estimatedNetTl": 76.19,
+      "sourceSlug": "/tr/tiktok/hediyeler/wakey-mallow/"
+    },
+    {
+      "name": "Rüzgar Dansözü",
+      "coins": 300,
+      "estimatedNetKurus": 7644,
+      "estimatedNetTl": 76.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/air-dancer/"
+    },
+    {
+      "name": "Elmas aşk yüzüğü",
+      "coins": 300,
+      "estimatedNetKurus": 7644,
+      "estimatedNetTl": 76.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/diamond-ring-of-love/"
+    },
+    {
+      "name": "Kuş Tüyü Maske",
+      "coins": 300,
+      "estimatedNetKurus": 7644,
+      "estimatedNetTl": 76.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/feather-mask/"
+    },
+    {
+      "name": "Galaksinin En En İyisi",
+      "coins": 300,
+      "estimatedNetKurus": 7644,
+      "estimatedNetTl": 76.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/galaxys-bestest/"
+    },
+    {
+      "name": "Tezahürat Yapan Maymun",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/backing-monkey/"
+    },
+    {
+      "name": "Yarasa Kanadı Şapka",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/batwing-hat/"
+    },
+    {
+      "name": "Kumsal Marakası",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/beach-maracas/"
+    },
+    {
+      "name": "Yavru Kedi Ol",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/become-kitten/"
+    },
+    {
+      "name": "Kelebek Esintisi",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/butterfly-vibe/"
+    },
+    {
+      "name": "Şeker Buketi",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/candy-bouquet-349/"
+    },
+    {
+      "name": "Yağmurda Chopin",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/chopin-in-the-rain/"
+    },
+    {
+      "name": "Yaratıcı Hayalperest",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/craft-dreamer/"
+    },
+    {
+      "name": "Djembe Ustası",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/djembe-master/"
+    },
+    {
+      "name": "Elektronik Ritimler",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/electro-vibes/"
+    },
+    {
+      "name": "Zencefilli Kurabiye Adam",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/gingerbread-man/"
+    },
+    {
+      "name": "Meyve Suyu Şapkası",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/juicy-cap/"
+    },
+    {
+      "name": "Renkli İzler",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/marked-with-love/"
+    },
+    {
+      "name": "Anne Şapkası",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/moms-bonnet/"
+    },
+    {
+      "name": "Retro Kulaklık",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/retro-headset/"
+    },
+    {
+      "name": "Retro Melodi",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/retro-melody/"
+    },
+    {
+      "name": "Rock'çı Mantar",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/rocking-shroom/"
+    },
+    {
+      "name": "Işıltılı Midilli",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/sparkle-pony/"
+    },
+    {
+      "name": "DJ Fok",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/spin-seal/"
+    },
+    {
+      "name": "İlkbahar Buketi",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/spring-bouquet/"
+    },
+    {
+      "name": "Yıldızlı Fok",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/starry-seal/"
+    },
+    {
+      "name": "Ukulele Sanatçısı",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/ukulele-player/"
+    },
+    {
+      "name": "Eski tip pilot",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/vintage-flight/"
+    },
+    {
+      "name": "Plak Çevirme",
+      "coins": 349,
+      "estimatedNetKurus": 8893,
+      "estimatedNetTl": 88.93,
+      "sourceSlug": "/tr/tiktok/hediyeler/vinyl-flip/"
+    },
+    {
+      "name": "Uzaylı Dost",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/alien-buddy/"
+    },
+    {
+      "name": "Aurora Ritmi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/aurora-groove/"
+    },
+    {
+      "name": "Avanos Çömleği",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/avanos-pottery/"
+    },
+    {
+      "name": "Ritim Kanatları",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/beat-wings/"
+    },
+    {
+      "name": "Çiçek Perisi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/blossom-fairy/"
+    },
+    {
+      "name": "Kaktüs Dansı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/cactus-shuffle/"
+    },
+    {
+      "name": "Konfeti Ayı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/confetti-bear/"
+    },
+    {
+      "name": "Çölde Hayatta Kalma",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-survivals/"
+    },
+    {
+      "name": "DJ Seti",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/dj-set/"
+    },
+    {
+      "name": "Rüya Şapkası",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/dreamy-hat/"
+    },
+    {
+      "name": "Pilot Anne",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/echo-mom/"
+    },
+    {
+      "name": "Peri Madalyonu",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/fairy-locket/"
+    },
+    {
+      "name": "Çiçek Serenadı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/floral-serenade/"
+    },
+    {
+      "name": "Sonsuzluk Gülü",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/forever-rosa/"
+    },
+    {
+      "name": "Sağlık İksiri",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/health-potion/"
+    },
+    {
+      "name": "Eğlenceli Dost Jollie",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/jollie-the-joy-bean/"
+    },
+    {
+      "name": "Yoğuran Yavru Kedi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/kitten-kneading/"
+    },
+    {
+      "name": "Kelebek dans etsin",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/let-butterfly-dances/"
+    },
+    {
+      "name": "Şanslı Kedi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/lucky-cat/"
+    },
+    {
+      "name": "Büyülü Ritim",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-rhythm/"
+    },
+    {
+      "name": "Melodi Kulaklığı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/melody-headset/"
+    },
+    {
+      "name": "Su Samuru Öpücüğü",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/otter-kiss/"
+    },
+    {
+      "name": "Şipşak Panda",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/panda-snap/"
+    },
+    {
+      "name": "Baba Kapibara",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/papa-capybara/"
+    },
+    {
+      "name": "Çekme Çubuğu",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/pull-rod/"
+    },
+    {
+      "name": "Keyifli Kaz",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/relaxed-goose/"
+    },
+    {
+      "name": "Rock'çı Dost Rocky",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/rocky-the-rock-bean/"
+    },
+    {
+      "name": "Güllerin Dostu Rosie",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/rosie-the-rose-bean/"
+    },
+    {
+      "name": "Rosie'nin Saksafonu",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/rosies-concert/"
+    },
+    {
+      "name": "Akıllı Dost Sage",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/sage-the-smart-bean/"
+    },
+    {
+      "name": "Sage'in Hamlesi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/sages-slash/"
+    },
+    {
+      "name": "Noel Baba Baykuş Sürprizi",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/santa-owl-surprise/"
+    },
+    {
+      "name": "Elmayı Vur",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/shoot-the-apple/"
+    },
+    {
+      "name": "Senkron Söyle",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/sing-in-sync/"
+    },
+    {
+      "name": "Şarkı Söyleyen Saksafon",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/singing-sax/"
+    },
+    {
+      "name": "Ağırlık Kaldıran Kaplan",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiger-lift/"
+    },
+    {
+      "name": "Tom'un Sarılışı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/toms-hug/"
+    },
+    {
+      "name": "Vokalist Ayı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/vocal-bear/"
+    },
+    {
+      "name": "Kemençe Rüzgârı",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/wind-on-kemenche/"
+    },
+    {
+      "name": "Seviliyorsun",
+      "coins": 399,
+      "estimatedNetKurus": 10167,
+      "estimatedNetTl": 101.67,
+      "sourceSlug": "/tr/tiktok/hediyeler/you-are-loved/"
+    },
+    {
+      "name": "Uçuşan Hoparlörler",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/bounce-speakers/"
+    },
+    {
+      "name": "Yaramaz Yavru",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/cheeky-pup/"
+    },
+    {
+      "name": "Kristal Rüyalar",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/crystal-dreams/"
+    },
+    {
+      "name": "DJ Dalgası",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/dj-wave/"
+    },
+    {
+      "name": "Muhteşem Şef",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/glorious-chef/"
+    },
+    {
+      "name": "Kalp Atışı Tuşları",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/heartbeat-keys/"
+    },
+    {
+      "name": "Sihirli Akordeon",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-accordion/"
+    },
+    {
+      "name": "Mikrofon Şampiyonu",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/mic-champ/"
+    },
+    {
+      "name": "Moped",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/moped/"
+    },
+    {
+      "name": "Neon Rock Yıldızı",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/neon-rockstar/"
+    },
+    {
+      "name": "Popçu Papağan",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/pop-parrot/"
+    },
+    {
+      "name": "Punch Sarılması",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/punch-cuddle/"
+    },
+    {
+      "name": "Ren Geyiği Fincanı",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/reindeer-milk/"
+    },
+    {
+      "name": "Rock'çı Kediler",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/rock-cats/"
+    },
+    {
+      "name": "Rock İdolü",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/rock-idol/"
+    },
+    {
+      "name": "Siren Yankısı",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/sirens-echo/"
+    },
+    {
+      "name": "Süper Baba",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/super-dad/"
+    },
+    {
+      "name": "The Remedy",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/the-mrazhemian/"
+    },
+    {
+      "name": "Dilek Pastası",
+      "coins": 400,
+      "estimatedNetKurus": 10192,
+      "estimatedNetTl": 101.92,
+      "sourceSlug": "/tr/tiktok/hediyeler/wishing-cake/"
+    },
+    {
+      "name": "Şirin Beyzbolcu",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/batting-cutie/"
+    },
+    {
+      "name": "Çarpan Kalp",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/beating-heart/"
+    },
+    {
+      "name": "Şeker Ganimeti",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/candy-loot/"
+    },
+    {
+      "name": "Kaydedilmiş Sesler",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/captured-vocals/"
+    },
+    {
+      "name": "Palyaço Boogie",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/clown-boogie/"
+    },
+    {
+      "name": "Siber Yaylılar",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/cyber-strings/"
+    },
+    {
+      "name": "Elektronik Aşk Şarkısı",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/electronic-love-song/"
+    },
+    {
+      "name": "\"Bir Daha\" Alkışı",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/encore-clap/"
+    },
+    {
+      "name": "Şimşek Görünümü",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/lightning-look/"
+    },
+    {
+      "name": "Miyav Trompeti",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/meowsic-trumpet/"
+    },
+    {
+      "name": "Korsan Hazinesi",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/pirates-treasure/"
+    },
+    {
+      "name": "Rock and Roll",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/rock-and-roll/"
+    },
+    {
+      "name": "Uzay Aşkı",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/space-love/"
+    },
+    {
+      "name": "Noel Ağacı Şapkası",
+      "coins": 449,
+      "estimatedNetKurus": 11441,
+      "estimatedNetTl": 114.41,
+      "sourceSlug": "/tr/tiktok/hediyeler/xmas-tree-hat/"
+    },
+    {
+      "name": "Kutlama Şapkası",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/celebration-hat/"
+    },
+    {
+      "name": "Şehirde Pop",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/city-pop/"
+    },
+    {
+      "name": "Yonca Şapka",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/clover-hat/"
+    },
+    {
+      "name": "Aşk Koalası",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/cupid-koala/"
+    },
+    {
+      "name": "Işıklı Tezahürat",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/glow-chant/"
+    },
+    {
+      "name": "Eğlenceli Hasır Şapka",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/groove-straw/"
+    },
+    {
+      "name": "Cadılar Bayramı Eğlenceli Şapka",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/halloween-fun-hat/"
+    },
+    {
+      "name": "Neşeli Şapka",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/hat-of-joy/"
+    },
+    {
+      "name": "Müzik Şefi",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/music-conductor/"
+    },
+    {
+      "name": "Ofis Pengueni",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/office-penguin/"
+    },
+    {
+      "name": "Pati Çağrısı",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/paw-call/"
+    },
+    {
+      "name": "Pembe Kovboy",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/pink-cowboy/"
+    },
+    {
+      "name": "Güçlü Zihin",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/powerful-mind/"
+    },
+    {
+      "name": "Tembel Bakış",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/sloth-peek/"
+    },
+    {
+      "name": "Kirişte Denge",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/steady-on-the-beam/"
+    },
+    {
+      "name": "Süper Kadın",
+      "coins": 450,
+      "estimatedNetKurus": 11466,
+      "estimatedNetTl": 114.66,
+      "sourceSlug": "/tr/tiktok/hediyeler/superwoman/"
+    },
+    {
+      "name": "barbekü",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/bbq-grill/"
+    },
+    {
+      "name": "Mercan",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/coral/"
+    },
+    {
+      "name": "Gözünüz Topta",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/eye-on-the-ball/"
+    },
+    {
+      "name": "Tüylü Davul",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/fuzzy-drum/"
+    },
+    {
+      "name": "Eller Yukarı",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/hands-up/"
+    },
+    {
+      "name": "Klavye Ustası",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/key-master/"
+    },
+    {
+      "name": "Lolipop Hediye Kutusu",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/lollipop-gift-box/"
+    },
+    {
+      "name": "Gül Ses Dalgası",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/rose-soundwave/"
+    },
+    {
+      "name": "Şarkı Söyleyen Bufalo",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/singing-buffalo/"
+    },
+    {
+      "name": "Birlikte Kıtası",
+      "coins": 499,
+      "estimatedNetKurus": 12715,
+      "estimatedNetTl": 127.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/together-continent/"
+    },
+    {
+      "name": "Sonbahar Yaprakları",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/autumn-leaves/"
+    },
+    {
+      "name": "Tavşan Şapkası",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/bunny-crown/"
+    },
+    {
+      "name": "Sıcacık Noel Seti",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/cozy-xmas-set/"
+    },
+    {
+      "name": "DJ Gözlüğü",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/dj-glasses/"
+    },
+    {
+      "name": "Ejderha Tacı",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/dragon-crown/"
+    },
+    {
+      "name": "Bateri Dâhisi",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/drum-genius/"
+    },
+    {
+      "name": "Davul Patlaması",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/drum-pop/"
+    },
+    {
+      "name": "Hazine Tabancası",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/gem-gun/"
+    },
+    {
+      "name": "Kalp Gitar",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-guitar/"
+    },
+    {
+      "name": "Kalp Atışları",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/heartbeats/"
+    },
+    {
+      "name": "Bal Telleri",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/honey-strummer/"
+    },
+    {
+      "name": "Demir Çapa",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/iron-anchor/"
+    },
+    {
+      "name": "Ormanda Blitzy",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/jungle-blitzy/"
+    },
+    {
+      "name": "Ormanda Cooper",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/jungle-cooper/"
+    },
+    {
+      "name": "Ormanda Dino",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/jungle-diny/"
+    },
+    {
+      "name": "Ormanda Tom",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/jungle-tom/"
+    },
+    {
+      "name": "Aslan Yelesi",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/lions-mane/"
+    },
+    {
+      "name": "Müzikte Kaybolmak",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/lost-in-your-music/"
+    },
+    {
+      "name": "Aşk Balonu",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-balloon/"
+    },
+    {
+      "name": "Sihirli Aksesuar",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-prop/"
+    },
+    {
+      "name": "Make it rain",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/make-it-rain/"
+    },
+    {
+      "name": "Maç Ustası",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/match-master/"
+    },
+    {
+      "name": "Denizkızı",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/mermaid/"
+    },
+    {
+      "name": "Para Tabancası",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/money-gun/"
+    },
+    {
+      "name": "Gizemli Kutu",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/mystery-box/"
+    },
+    {
+      "name": "Karşınızda Jollie!",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/out-pops-jollie/"
+    },
+    {
+      "name": "Çayırda Blitzy",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/prairie-blitzy/"
+    },
+    {
+      "name": "Çayırda Cooper",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/prairie-cooper/"
+    },
+    {
+      "name": "Çayırda Dino",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/prairie-diny/"
+    },
+    {
+      "name": "Çayırda Tom",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/prairie-tom/"
+    },
+    {
+      "name": "Prince",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/prince/"
+    },
+    {
+      "name": "Yarış Kaskı",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/racing-helmet/"
+    },
+    {
+      "name": "Anne Kanguru",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/roo-mother/"
+    },
+    {
+      "name": "Güller",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/roses/"
+    },
+    {
+      "name": "Savaşçı Miğferi",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/shell-of-a-warrior/"
+    },
+    {
+      "name": "Ses Büyüsü",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/sound-spell/"
+    },
+    {
+      "name": "Yıldızlı Pofuduk",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/starry-fluff/"
+    },
+    {
+      "name": "VR Gözlükleri",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/vr-goggles/"
+    },
+    {
+      "name": "XXXL Çiçekler",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/xxxl-flowers/"
+    },
+    {
+      "name": "Harikasın",
+      "coins": 500,
+      "estimatedNetKurus": 12740,
+      "estimatedNetTl": 127.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/youre-amazing/"
+    },
+    {
+      "name": "Baloncuk Öpücüğü",
+      "coins": 530,
+      "estimatedNetKurus": 13504,
+      "estimatedNetTl": 135.04,
+      "sourceSlug": "/tr/tiktok/hediyeler/bubbly-kiss/"
+    },
+    {
+      "name": "Davulcu Hamster",
+      "coins": 549,
+      "estimatedNetKurus": 13989,
+      "estimatedNetTl": 139.89,
+      "sourceSlug": "/tr/tiktok/hediyeler/drum-hamster/"
+    },
+    {
+      "name": "Kovan Kaçışı",
+      "coins": 549,
+      "estimatedNetKurus": 13989,
+      "estimatedNetTl": 139.89,
+      "sourceSlug": "/tr/tiktok/hediyeler/hive-escape/"
+    },
+    {
+      "name": "Meyve Kutusu",
+      "coins": 599,
+      "estimatedNetKurus": 15263,
+      "estimatedNetTl": 152.63,
+      "sourceSlug": "/tr/tiktok/hediyeler/fruit-box/"
+    },
+    {
+      "name": "Holografik Futbol Kartı",
+      "coins": 599,
+      "estimatedNetKurus": 15263,
+      "estimatedNetTl": 152.63,
+      "sourceSlug": "/tr/tiktok/hediyeler/soccer-holo/"
+    },
+    {
+      "name": "Işıltılı Kanatlar",
+      "coins": 600,
+      "estimatedNetKurus": 15288,
+      "estimatedNetTl": 152.88,
+      "sourceSlug": "/tr/tiktok/hediyeler/join-butterflies/"
+    },
+    {
+      "name": "Sakura Flütü",
+      "coins": 600,
+      "estimatedNetKurus": 15288,
+      "estimatedNetTl": 152.88,
+      "sourceSlug": "/tr/tiktok/hediyeler/sakura-flute/"
+    },
+    {
+      "name": "Sakura Tarzı DJ",
+      "coins": 600,
+      "estimatedNetKurus": 15288,
+      "estimatedNetTl": 152.88,
+      "sourceSlug": "/tr/tiktok/hediyeler/sakura-style-dj/"
+    },
+    {
+      "name": "Denizatı Pop",
+      "coins": 649,
+      "estimatedNetKurus": 16537,
+      "estimatedNetTl": 165.37,
+      "sourceSlug": "/tr/tiktok/hediyeler/seahorse-pop/"
+    },
+    {
+      "name": "Kuğu",
+      "coins": 699,
+      "estimatedNetKurus": 17811,
+      "estimatedNetTl": 178.11,
+      "sourceSlug": "/tr/tiktok/hediyeler/swan/"
+    },
+    {
+      "name": "Cafe Racer",
+      "coins": 700,
+      "estimatedNetKurus": 17836,
+      "estimatedNetTl": 178.36,
+      "sourceSlug": "/tr/tiktok/hediyeler/cafe-racer/"
+    },
+    {
+      "name": "Renkli Kanatlar",
+      "coins": 700,
+      "estimatedNetKurus": 17836,
+      "estimatedNetTl": 178.36,
+      "sourceSlug": "/tr/tiktok/hediyeler/colorful-wings/"
+    },
+    {
+      "name": "Pamuk Şeker",
+      "coins": 700,
+      "estimatedNetKurus": 17836,
+      "estimatedNetTl": 178.36,
+      "sourceSlug": "/tr/tiktok/hediyeler/cotton-candy/"
+    },
+    {
+      "name": "Yıldız Cazibesi",
+      "coins": 700,
+      "estimatedNetKurus": 17836,
+      "estimatedNetTl": 178.36,
+      "sourceSlug": "/tr/tiktok/hediyeler/sax-appeal/"
+    },
+    {
+      "name": "Van Kedisi",
+      "coins": 799,
+      "estimatedNetKurus": 20359,
+      "estimatedNetTl": 203.59,
+      "sourceSlug": "/tr/tiktok/hediyeler/the-van-cat/"
+    },
+    {
+      "name": "Oyuncak makinesi",
+      "coins": 800,
+      "estimatedNetKurus": 20384,
+      "estimatedNetTl": 203.84,
+      "sourceSlug": "/tr/tiktok/hediyeler/claw-machine/"
+    },
+    {
+      "name": "Efsanevi Piyanist",
+      "coins": 800,
+      "estimatedNetKurus": 20384,
+      "estimatedNetTl": 203.84,
+      "sourceSlug": "/tr/tiktok/hediyeler/epic-pianist/"
+    },
+    {
+      "name": "Kader kutusu",
+      "coins": 899,
+      "estimatedNetKurus": 22907,
+      "estimatedNetTl": 229.07,
+      "sourceSlug": "/tr/tiktok/hediyeler/box-of-destiny/"
+    },
+    {
+      "name": "Gece Krallığı",
+      "coins": 899,
+      "estimatedNetKurus": 22907,
+      "estimatedNetTl": 229.07,
+      "sourceSlug": "/tr/tiktok/hediyeler/kindom-of-night/"
+    },
+    {
+      "name": "Sahne Kıvrılması",
+      "coins": 899,
+      "estimatedNetKurus": 22907,
+      "estimatedNetTl": 229.07,
+      "sourceSlug": "/tr/tiktok/hediyeler/stage-wiggle/"
+    },
+    {
+      "name": "Tren",
+      "coins": 899,
+      "estimatedNetKurus": 22907,
+      "estimatedNetTl": 229.07,
+      "sourceSlug": "/tr/tiktok/hediyeler/train/"
+    },
+    {
+      "name": "Eğlenceli Şapka",
+      "coins": 900,
+      "estimatedNetKurus": 22932,
+      "estimatedNetTl": 229.32,
+      "sourceSlug": "/tr/tiktok/hediyeler/funky-hatter/"
+    },
+    {
+      "name": "Büyük gösteri",
+      "coins": 999,
+      "estimatedNetKurus": 25455,
+      "estimatedNetTl": 254.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/grand-show/"
+    },
+    {
+      "name": "Sıcak Hava Balonu",
+      "coins": 999,
+      "estimatedNetKurus": 25455,
+      "estimatedNetTl": 254.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/hot-air-balloon-999/"
+    },
+    {
+      "name": "Şanslı Airdrop Kutusu",
+      "coins": 999,
+      "estimatedNetKurus": 25455,
+      "estimatedNetTl": 254.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/lucky-airdrop-box/"
+    },
+    {
+      "name": "Birlikte Seyahat",
+      "coins": 999,
+      "estimatedNetKurus": 25455,
+      "estimatedNetTl": 254.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/travel-with-you/"
+    },
+    {
+      "name": "Ünlü Kişi",
+      "coins": 999,
+      "estimatedNetKurus": 25455,
+      "estimatedNetTl": 254.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/trending-figure/"
+    },
+    {
+      "name": "Gran's Favorites",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/a-garden-yonder/"
+    },
+    {
+      "name": "Çiçek Açan Şeritler",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/blooming-ribbons/"
+    },
+    {
+      "name": "Çölde Blitzy",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-blitzy/"
+    },
+    {
+      "name": "Çölde Cooper",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-cooper/"
+    },
+    {
+      "name": "Çölde Dino",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-diny/"
+    },
+    {
+      "name": "Çölde Tom",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-tom/"
+    },
+    {
+      "name": "Peri Kanatları",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/fairy-wings/"
+    },
+    {
+      "name": "Volkanda Blitzy",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/firepit-blitzy/"
+    },
+    {
+      "name": "Volkanda Cooper",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/firepit-cooper/"
+    },
+    {
+      "name": "Volkanda Dino",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/firepit-diny/"
+    },
+    {
+      "name": "Volkanda Tom",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/firepit-tom/"
+    },
+    {
+      "name": "Flamingo Ritmi",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/flamingo-groove/"
+    },
+    {
+      "name": "Galaksi",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/galaxy/"
+    },
+    {
+      "name": "Zürafa",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/giraffe/"
+    },
+    {
+      "name": "Parlayan Denizanası",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/glowing-jellyfish/"
+    },
+    {
+      "name": "Demir Olta",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/iron-rod/"
+    },
+    {
+      "name": "LIVE Pro Rozeti",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-pro-badge/"
+    },
+    {
+      "name": "Sihir İksiri",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-potion/"
+    },
+    {
+      "name": "Parlak sıcak hava balonu",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/shiny-air-balloon/"
+    },
+    {
+      "name": "Işıltılı Dans",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/sparkle-dance/"
+    },
+    {
+      "name": "Tundrada Blitzy",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/tundra-blitzy/"
+    },
+    {
+      "name": "Tundrada Cooper",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/tundra-cooper/"
+    },
+    {
+      "name": "Tundrada Dino",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/tundra-diny/"
+    },
+    {
+      "name": "Tundrada Tom",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/tundra-tom/"
+    },
+    {
+      "name": "Karpuz Aşkı",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/watermelon-love/"
+    },
+    {
+      "name": "Karpuz Partisi",
+      "coins": 1000,
+      "estimatedNetKurus": 25480,
+      "estimatedNetTl": 254.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/watermelon-party/"
+    },
+    {
+      "name": "Şeker Bulutları",
+      "coins": 1030,
+      "estimatedNetKurus": 26244,
+      "estimatedNetTl": 262.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/candy-puffs/"
+    },
+    {
+      "name": "Neşe Balonu",
+      "coins": 1030,
+      "estimatedNetKurus": 26244,
+      "estimatedNetTl": 262.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/joy-floats/"
+    },
+    {
+      "name": "Balkabağı Arabası",
+      "coins": 1031,
+      "estimatedNetKurus": 26270,
+      "estimatedNetTl": 262.7,
+      "sourceSlug": "/tr/tiktok/hediyeler/pumpkin-carriage/"
+    },
+    {
+      "name": "Havai fişek",
+      "coins": 1088,
+      "estimatedNetKurus": 27722,
+      "estimatedNetTl": 277.22,
+      "sourceSlug": "/tr/tiktok/hediyeler/fireworks/"
+    },
+    {
+      "name": "Elmas",
+      "coins": 1099,
+      "estimatedNetKurus": 28003,
+      "estimatedNetTl": 280.03,
+      "sourceSlug": "/tr/tiktok/hediyeler/diamond/"
+    },
+    {
+      "name": "Özel Kıvılcım",
+      "coins": 1099,
+      "estimatedNetKurus": 28003,
+      "estimatedNetTl": 280.03,
+      "sourceSlug": "/tr/tiktok/hediyeler/exclusive-spark/"
+    },
+    {
+      "name": "Altın Yıldızlar",
+      "coins": 1099,
+      "estimatedNetKurus": 28003,
+      "estimatedNetTl": 280.03,
+      "sourceSlug": "/tr/tiktok/hediyeler/golden-stars/"
+    },
+    {
+      "name": "Tavşan DJ",
+      "coins": 1200,
+      "estimatedNetKurus": 30576,
+      "estimatedNetTl": 305.76,
+      "sourceSlug": "/tr/tiktok/hediyeler/bunny-dj/"
+    },
+    {
+      "name": "Yıldız Işığı Asası",
+      "coins": 1200,
+      "estimatedNetKurus": 30576,
+      "estimatedNetTl": 305.76,
+      "sourceSlug": "/tr/tiktok/hediyeler/starlight-sceptre/"
+    },
+    {
+      "name": "Aşk Sığınağı",
+      "coins": 1200,
+      "estimatedNetKurus": 30576,
+      "estimatedNetTl": 305.76,
+      "sourceSlug": "/tr/tiktok/hediyeler/umbrella-of-love/"
+    },
+    {
+      "name": "Sihirli Kar Tanesi",
+      "coins": 1299,
+      "estimatedNetKurus": 33099,
+      "estimatedNetTl": 330.99,
+      "sourceSlug": "/tr/tiktok/hediyeler/frozen-magic/"
+    },
+    {
+      "name": "Cadılar Bayramı İçeceği",
+      "coins": 1299,
+      "estimatedNetKurus": 33099,
+      "estimatedNetTl": 330.99,
+      "sourceSlug": "/tr/tiktok/hediyeler/halloween-drink/"
+    },
+    {
+      "name": "Sonbahar Pikniği",
+      "coins": 1300,
+      "estimatedNetKurus": 33124,
+      "estimatedNetTl": 331.24,
+      "sourceSlug": "/tr/tiktok/hediyeler/autumn-picnic/"
+    },
+    {
+      "name": "Parti Lazeri",
+      "coins": 1300,
+      "estimatedNetKurus": 33124,
+      "estimatedNetTl": 331.24,
+      "sourceSlug": "/tr/tiktok/hediyeler/party-laser/"
+    },
+    {
+      "name": "Canlı Sahne",
+      "coins": 1400,
+      "estimatedNetKurus": 35672,
+      "estimatedNetTl": 356.72,
+      "sourceSlug": "/tr/tiktok/hediyeler/vibrant-stage/"
+    },
+    {
+      "name": "Astro Ayı",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/astrobear/"
+    },
+    {
+      "name": "Hayallerinin Peşinde",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/chasing-the-dream/"
+    },
+    {
+      "name": "Kiraz Çiçekleri",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/cherry-blossoms/"
+    },
+    {
+      "name": "Gelecekte Karşılaşma",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/future-encounter/"
+    },
+    {
+      "name": "Tebrik Kartı",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/greeting-card/"
+    },
+    {
+      "name": "Ateşleme Kontrolü",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/ignition-check/"
+    },
+    {
+      "name": "Seviye Gemisi",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/level-ship-1500/"
+    },
+    {
+      "name": "Aşk Kilidi",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/lovers-lock/"
+    },
+    {
+      "name": "Yarışta İlk Çıkış",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/racing-debut/"
+    },
+    {
+      "name": "Kontrol Altında",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/under-control/"
+    },
+    {
+      "name": "Viking Hammer",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/viking-hammer/"
+    },
+    {
+      "name": "Düğün",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/wedding/"
+    },
+    {
+      "name": "Çılgın Mikrofon",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/wild-mic/"
+    },
+    {
+      "name": "Çok Havalısın",
+      "coins": 1500,
+      "estimatedNetKurus": 38220,
+      "estimatedNetTl": 382.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/youre-so-fly/"
+    },
+    {
+      "name": "Kayan Yıldızlar",
+      "coins": 1580,
+      "estimatedNetKurus": 40258,
+      "estimatedNetTl": 402.58,
+      "sourceSlug": "/tr/tiktok/hediyeler/shooting-stars/"
+    },
+    {
+      "name": "Çiçek Açmış Kalp",
+      "coins": 1599,
+      "estimatedNetKurus": 40743,
+      "estimatedNetTl": 407.43,
+      "sourceSlug": "/tr/tiktok/hediyeler/blooming-heart/"
+    },
+    {
+      "name": "Kalem fener",
+      "coins": 1599,
+      "estimatedNetKurus": 40743,
+      "estimatedNetTl": 407.43,
+      "sourceSlug": "/tr/tiktok/hediyeler/penlight/"
+    },
+    {
+      "name": "Sarıl Geçsin",
+      "coins": 1600,
+      "estimatedNetKurus": 40768,
+      "estimatedNetTl": 407.68,
+      "sourceSlug": "/tr/tiktok/hediyeler/hug-it-better/"
+    },
+    {
+      "name": "Başlıyoruz",
+      "coins": 1799,
+      "estimatedNetKurus": 45839,
+      "estimatedNetTl": 458.39,
+      "sourceSlug": "/tr/tiktok/hediyeler/here-we-go/"
+    },
+    {
+      "name": "Dokuz Kuyruklu Tilki",
+      "coins": 1800,
+      "estimatedNetKurus": 45864,
+      "estimatedNetTl": 458.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/fox-legend/"
+    },
+    {
+      "name": "Freestyle",
+      "coins": 1800,
+      "estimatedNetKurus": 45864,
+      "estimatedNetTl": 458.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/freestyle-1800/"
+    },
+    {
+      "name": "Aşk Damlası",
+      "coins": 1800,
+      "estimatedNetKurus": 45864,
+      "estimatedNetTl": 458.64,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-drop/"
+    },
+    {
+      "name": "Tanuki Kestane",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/catch-the-harvest/"
+    },
+    {
+      "name": "Cooper Eve Uçuyor",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/cooper-flies-home/"
+    },
+    {
+      "name": "Hazırlanma",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/getting-ready/"
+    },
+    {
+      "name": "Gizemli Havai Fişek",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/mystery-firework/"
+    },
+    {
+      "name": "Kapadokya Rüyası",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/sky-drift-1999/"
+    },
+    {
+      "name": "Kırmızı Halının Yıldızı",
+      "coins": 1999,
+      "estimatedNetKurus": 50935,
+      "estimatedNetTl": 509.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/star-of-red-carpet/"
+    },
+    {
+      "name": "Cooper Picnic",
+      "coins": 2000,
+      "estimatedNetKurus": 50960,
+      "estimatedNetTl": 509.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/cooper-picnic/"
+    },
+    {
+      "name": "Kristal Taç",
+      "coins": 2000,
+      "estimatedNetKurus": 50960,
+      "estimatedNetTl": 509.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/crystal-crown/"
+    },
+    {
+      "name": "Yıldızlara Doğru",
+      "coins": 2000,
+      "estimatedNetKurus": 50960,
+      "estimatedNetTl": 509.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/sky-drift-2000/"
+    },
+    {
+      "name": "Balina Dalışı",
+      "coins": 2150,
+      "estimatedNetKurus": 54782,
+      "estimatedNetTl": 547.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/whale-diving/"
+    },
+    {
+      "name": "Rosie'ye Öpücük Gönderin",
+      "coins": 2199,
+      "estimatedNetKurus": 56031,
+      "estimatedNetTl": 560.31,
+      "sourceSlug": "/tr/tiktok/hediyeler/blow-rosie-kisses/"
+    },
+    {
+      "name": "Jollie'nin Kalbi",
+      "coins": 2199,
+      "estimatedNetKurus": 56031,
+      "estimatedNetTl": 560.31,
+      "sourceSlug": "/tr/tiktok/hediyeler/jollies-heartland/"
+    },
+    {
+      "name": "Rocky'nin Yumruğu",
+      "coins": 2199,
+      "estimatedNetKurus": 56031,
+      "estimatedNetTl": 560.31,
+      "sourceSlug": "/tr/tiktok/hediyeler/rockys-punch/"
+    },
+    {
+      "name": "Sage'in Jeton Botu",
+      "coins": 2199,
+      "estimatedNetKurus": 56031,
+      "estimatedNetTl": 560.31,
+      "sourceSlug": "/tr/tiktok/hediyeler/sages-coinbot/"
+    },
+    {
+      "name": "Işık Dalgaları",
+      "coins": 2200,
+      "estimatedNetKurus": 56056,
+      "estimatedNetTl": 560.56,
+      "sourceSlug": "/tr/tiktok/hediyeler/wave-lights/"
+    },
+    {
+      "name": "Buzlu Tatlar",
+      "coins": 2380,
+      "estimatedNetKurus": 60642,
+      "estimatedNetTl": 606.42,
+      "sourceSlug": "/tr/tiktok/hediyeler/by-the-glaziers/"
+    },
+    {
+      "name": "Chopper Motosiklet",
+      "coins": 2499,
+      "estimatedNetKurus": 63675,
+      "estimatedNetTl": 636.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/chopper-bike/"
+    },
+    {
+      "name": "Hızlı Ayaklı Tom",
+      "coins": 2499,
+      "estimatedNetKurus": 63675,
+      "estimatedNetTl": 636.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/tom-thunderfoot/"
+    },
+    {
+      "name": "Hayvan Grubu",
+      "coins": 2500,
+      "estimatedNetKurus": 63700,
+      "estimatedNetTl": 637,
+      "sourceSlug": "/tr/tiktok/hediyeler/animal-band/"
+    },
+    {
+      "name": "Kutlama Bandı",
+      "coins": 2800,
+      "estimatedNetKurus": 71344,
+      "estimatedNetTl": 713.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/celebration-tape/"
+    },
+    {
+      "name": "Taç balığı",
+      "coins": 2800,
+      "estimatedNetKurus": 71344,
+      "estimatedNetTl": 713.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/crownfish/"
+    },
+    {
+      "name": "Kebap",
+      "coins": 2800,
+      "estimatedNetKurus": 71344,
+      "estimatedNetTl": 713.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/kebap/"
+    },
+    {
+      "name": "Beni Sev",
+      "coins": 2800,
+      "estimatedNetKurus": 71344,
+      "estimatedNetTl": 713.44,
+      "sourceSlug": "/tr/tiktok/hediyeler/stroke-me/"
+    },
+    {
+      "name": "Tom ve Sam'in Deniz Yolculuğu",
+      "coins": 2850,
+      "estimatedNetKurus": 72618,
+      "estimatedNetTl": 726.18,
+      "sourceSlug": "/tr/tiktok/hediyeler/samfaring-tom/"
+    },
+    {
+      "name": "Dondurma Kamyonu",
+      "coins": 2988,
+      "estimatedNetKurus": 76134,
+      "estimatedNetTl": 761.34,
+      "sourceSlug": "/tr/tiktok/hediyeler/ice-cream-truck/"
+    },
+    {
+      "name": "Motorsiklet",
+      "coins": 2988,
+      "estimatedNetKurus": 76134,
+      "estimatedNetTl": 761.34,
+      "sourceSlug": "/tr/tiktok/hediyeler/motorcycle/"
+    },
+    {
+      "name": "Pembe Rüya",
+      "coins": 2988,
+      "estimatedNetKurus": 76134,
+      "estimatedNetTl": 761.34,
+      "sourceSlug": "/tr/tiktok/hediyeler/pink-dream/"
+    },
+    {
+      "name": "İşaret feneri",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/beacon/"
+    },
+    {
+      "name": "Kalp Balonu",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/heart-balloon/"
+    },
+    {
+      "name": "Efsane Parşömeni",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/legends-scroll/"
+    },
+    {
+      "name": "Seviye Atlama Sahne Işığı",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/level-up-spotlight/"
+    },
+    {
+      "name": "Gün Batımında Aşk",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/love-in-sunset/"
+    },
+    {
+      "name": "Maç Tutkunu",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/match-maniac/"
+    },
+    {
+      "name": "Parti Otobüsü",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/party-bus/"
+    },
+    {
+      "name": "Vatoz Serenadı",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/ray-serenade/"
+    },
+    {
+      "name": "Ritmik Ayı",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/rhythmic-bear/"
+    },
+    {
+      "name": "Rosie Sahnede",
+      "coins": 2999,
+      "estimatedNetKurus": 76415,
+      "estimatedNetTl": 764.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/rosie-on-stage/"
+    },
+    {
+      "name": "Meteor Yağmuru",
+      "coins": 3000,
+      "estimatedNetKurus": 76440,
+      "estimatedNetTl": 764.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/meteor-shower/"
+    },
+    {
+      "name": "Pervaneli Sırt Çantası",
+      "coins": 3000,
+      "estimatedNetKurus": 76440,
+      "estimatedNetTl": 764.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/rotary-backpack/"
+    },
+    {
+      "name": "Çağrı Borusu",
+      "coins": 3000,
+      "estimatedNetKurus": 76440,
+      "estimatedNetTl": 764.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/summoning-horn/"
+    },
+    {
+      "name": "Denizde Blitzy",
+      "coins": 3088,
+      "estimatedNetKurus": 78682,
+      "estimatedNetTl": 786.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/sea-blitzy/"
+    },
+    {
+      "name": "Denizde Cooper",
+      "coins": 3088,
+      "estimatedNetKurus": 78682,
+      "estimatedNetTl": 786.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/sea-cooper/"
+    },
+    {
+      "name": "Denizde Dino",
+      "coins": 3088,
+      "estimatedNetKurus": 78682,
+      "estimatedNetTl": 786.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/sea-diny/"
+    },
+    {
+      "name": "Denizde Tom",
+      "coins": 3088,
+      "estimatedNetKurus": 78682,
+      "estimatedNetTl": 786.82,
+      "sourceSlug": "/tr/tiktok/hediyeler/sea-tom/"
+    },
+    {
+      "name": "Hip-Hopçu Tavuk",
+      "coins": 3200,
+      "estimatedNetKurus": 81536,
+      "estimatedNetTl": 815.36,
+      "sourceSlug": "/tr/tiktok/hediyeler/hip-hop-hen/"
+    },
+    {
+      "name": "Büyük Hayaller",
+      "coins": 3350,
+      "estimatedNetKurus": 85358,
+      "estimatedNetTl": 853.58,
+      "sourceSlug": "/tr/tiktok/hediyeler/dream-big/"
+    },
+    {
+      "name": "Yukarı Bak",
+      "coins": 3350,
+      "estimatedNetKurus": 85358,
+      "estimatedNetTl": 853.58,
+      "sourceSlug": "/tr/tiktok/hediyeler/look-up/"
+    },
+    {
+      "name": "LIVE Ranking Party",
+      "coins": 3999,
+      "estimatedNetKurus": 101895,
+      "estimatedNetTl": 1018.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-ranking-party/"
+    },
+    {
+      "name": "Özgür Ruh",
+      "coins": 3999,
+      "estimatedNetKurus": 101895,
+      "estimatedNetTl": 1018.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/soaring-spirit/"
+    },
+    {
+      "name": "Sumo Cat",
+      "coins": 3999,
+      "estimatedNetKurus": 101895,
+      "estimatedNetTl": 1018.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/sumo-cat/"
+    },
+    {
+      "name": "Kompakt Elektrikli Araç",
+      "coins": 4000,
+      "estimatedNetKurus": 101920,
+      "estimatedNetTl": 1019.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/compact-ev/"
+    },
+    {
+      "name": "Sihirli Dünya",
+      "coins": 4088,
+      "estimatedNetKurus": 104162,
+      "estimatedNetTl": 1041.62,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-world/"
+    },
+    {
+      "name": "Parlak Parla",
+      "coins": 4088,
+      "estimatedNetKurus": 104162,
+      "estimatedNetTl": 1041.62,
+      "sourceSlug": "/tr/tiktok/hediyeler/shine-bright/"
+    },
+    {
+      "name": "Konseriniz",
+      "coins": 4500,
+      "estimatedNetKurus": 114660,
+      "estimatedNetTl": 1146.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/your-concert/"
+    },
+    {
+      "name": "Kızgın Ejderha",
+      "coins": 4888,
+      "estimatedNetKurus": 124546,
+      "estimatedNetTl": 1245.46,
+      "sourceSlug": "/tr/tiktok/hediyeler/fiery-dragon/"
+    },
+    {
+      "name": "Yavru Kedi Leon",
+      "coins": 4888,
+      "estimatedNetKurus": 124546,
+      "estimatedNetTl": 1245.46,
+      "sourceSlug": "/tr/tiktok/hediyeler/leon-the-kitten/"
+    },
+    {
+      "name": "Özel Jet",
+      "coins": 4888,
+      "estimatedNetKurus": 124546,
+      "estimatedNetTl": 1245.46,
+      "sourceSlug": "/tr/tiktok/hediyeler/private-jet/"
+    },
+    {
+      "name": "Şeker Bıyıklar",
+      "coins": 4918,
+      "estimatedNetKurus": 125311,
+      "estimatedNetTl": 1253.11,
+      "sourceSlug": "/tr/tiktok/hediyeler/sugar-whiskers/"
+    },
+    {
+      "name": "Muhafız Yemini",
+      "coins": 4999,
+      "estimatedNetKurus": 127375,
+      "estimatedNetTl": 1273.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/guardians-pledge/"
+    },
+    {
+      "name": "Kahraman Uzay Gemisi",
+      "coins": 4999,
+      "estimatedNetKurus": 127375,
+      "estimatedNetTl": 1273.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/hero-space-ship/"
+    },
+    {
+      "name": "Sage'in Serüveni",
+      "coins": 4999,
+      "estimatedNetKurus": 127375,
+      "estimatedNetTl": 1273.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/sages-venture/"
+    },
+    {
+      "name": "Spor Araba",
+      "coins": 4999,
+      "estimatedNetKurus": 127375,
+      "estimatedNetTl": 1273.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/sports-car-4999/"
+    },
+    {
+      "name": "Denizin Sınavı",
+      "coins": 4999,
+      "estimatedNetKurus": 127375,
+      "estimatedNetTl": 1273.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/the-trial-of-sea/"
+    },
+    {
+      "name": "Arcane Card",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/arcane-card/"
+    },
+    {
+      "name": "Chopin'in Nocturne'ü",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/chopins-nocturne/"
+    },
+    {
+      "name": "Topluluk Gücü",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/community-power/"
+    },
+    {
+      "name": "Çöl Kurdu",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-wolf-5000/"
+    },
+    {
+      "name": "Elmas Silah",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/diamond-gun/"
+    },
+    {
+      "name": "Döner",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/doner/"
+    },
+    {
+      "name": "Uçan Jetler",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/flying-jets/"
+    },
+    {
+      "name": "Leon'un Mühürlü Pelerini",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/leons-sigil-cape/"
+    },
+    {
+      "name": "Mistik Olta",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/mystic-rod/"
+    },
+    {
+      "name": "Deniz Kenarı Romantizmi",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/seaside-romance/"
+    },
+    {
+      "name": "Göldeki Kaplumbağa",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/turtle-at-the-lake/"
+    },
+    {
+      "name": "Unicorn Fantasy",
+      "coins": 5000,
+      "estimatedNetKurus": 127400,
+      "estimatedNetTl": 1274,
+      "sourceSlug": "/tr/tiktok/hediyeler/unicorn-fantasy/"
+    },
+    {
+      "name": "Pofuduk Dostlar",
+      "coins": 5388,
+      "estimatedNetKurus": 137286,
+      "estimatedNetTl": 1372.86,
+      "sourceSlug": "/tr/tiktok/hediyeler/fluffy-buddies/"
+    },
+    {
+      "name": "Çöl Kurdu",
+      "coins": 5500,
+      "estimatedNetKurus": 140140,
+      "estimatedNetTl": 1401.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/desert-wolf-5500/"
+    },
+    {
+      "name": "Kurt",
+      "coins": 5500,
+      "estimatedNetKurus": 140140,
+      "estimatedNetTl": 1401.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/wolf/"
+    },
+    {
+      "name": "Aslancık Bulutlarda",
+      "coins": 5888,
+      "estimatedNetKurus": 150026,
+      "estimatedNetTl": 1500.26,
+      "sourceSlug": "/tr/tiktok/hediyeler/cub-on-clouds/"
+    },
+    {
+      "name": "Kahramanın Serüveni",
+      "coins": 5888,
+      "estimatedNetKurus": 150026,
+      "estimatedNetTl": 1500.26,
+      "sourceSlug": "/tr/tiktok/hediyeler/valiant-odyssey/"
+    },
+    {
+      "name": "Sadık Kalp",
+      "coins": 5999,
+      "estimatedNetKurus": 152855,
+      "estimatedNetTl": 1528.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/devoted-heart/"
+    },
+    {
+      "name": "Hayalimdeki Sahne",
+      "coins": 5999,
+      "estimatedNetKurus": 152855,
+      "estimatedNetTl": 1528.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/my-dream-stage/"
+    },
+    {
+      "name": "Gelecek Şehri",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/future-city/"
+    },
+    {
+      "name": "Gol Anı",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/goal-highlight/"
+    },
+    {
+      "name": "Yokai Gecesi",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/night-of-yokai/"
+    },
+    {
+      "name": "Yenilenmiş Zırh",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/rust-reforged/"
+    },
+    {
+      "name": "Yeni Şehirde Sam",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/sam-in-new-city/"
+    },
+    {
+      "name": "Poz Ver",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/strike-a-pose/"
+    },
+    {
+      "name": "Güçlü Finiş",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/strong-finish/"
+    },
+    {
+      "name": "Sıkı Çalış Daha Sıkı Eğlen",
+      "coins": 6000,
+      "estimatedNetKurus": 152880,
+      "estimatedNetTl": 1528.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/work-hard-play-harder/"
+    },
+    {
+      "name": "Leopar Lili",
+      "coins": 6599,
+      "estimatedNetKurus": 168143,
+      "estimatedNetTl": 1681.43,
+      "sourceSlug": "/tr/tiktok/hediyeler/lili-the-leopard/"
+    },
+    {
+      "name": "TikTok Kırmızı Halı",
+      "coins": 6600,
+      "estimatedNetKurus": 168168,
+      "estimatedNetTl": 1681.68,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-red-carpet/"
+    },
+    {
+      "name": "Kutlama Zamanı",
+      "coins": 6999,
+      "estimatedNetKurus": 178335,
+      "estimatedNetTl": 1783.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/celebration-time/"
+    },
+    {
+      "name": "Mutlu Partiler",
+      "coins": 6999,
+      "estimatedNetKurus": 178335,
+      "estimatedNetTl": 1783.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/happy-party/"
+    },
+    {
+      "name": "Son Riff Kükremesi",
+      "coins": 6999,
+      "estimatedNetKurus": 178335,
+      "estimatedNetTl": 1783.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/last-riff-roar/"
+    },
+    {
+      "name": "Çiçekler geldi",
+      "coins": 7000,
+      "estimatedNetKurus": 178360,
+      "estimatedNetTl": 1783.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/flowers-come/"
+    },
+    {
+      "name": "Ralli Arabası",
+      "coins": 7000,
+      "estimatedNetKurus": 178360,
+      "estimatedNetTl": 1783.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/rally-car/"
+    },
+    {
+      "name": "Spor Araba",
+      "coins": 7000,
+      "estimatedNetKurus": 178360,
+      "estimatedNetTl": 1783.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/sports-car-7000/"
+    },
+    {
+      "name": "Majestic Hearts",
+      "coins": 7238,
+      "estimatedNetKurus": 184424,
+      "estimatedNetTl": 1844.24,
+      "sourceSlug": "/tr/tiktok/hediyeler/majestic-hearts/"
+    },
+    {
+      "name": "Alishan Treni",
+      "coins": 7999,
+      "estimatedNetKurus": 203815,
+      "estimatedNetTl": 2038.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/alishan-train/"
+    },
+    {
+      "name": "Yıldız Tahtı",
+      "coins": 7999,
+      "estimatedNetKurus": 203815,
+      "estimatedNetTl": 2038.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/star-throne/"
+    },
+    {
+      "name": "Cennet Kuşu",
+      "coins": 8000,
+      "estimatedNetKurus": 203840,
+      "estimatedNetTl": 2038.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/bird-of-paradise/"
+    },
+    {
+      "name": "Yıldız Feneri",
+      "coins": 8000,
+      "estimatedNetKurus": 203840,
+      "estimatedNetTl": 2038.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/star-lantern/"
+    },
+    {
+      "name": "Fırtına Dalgası Zırhı",
+      "coins": 8999,
+      "estimatedNetKurus": 229295,
+      "estimatedNetTl": 2292.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/stormwave-armor/"
+    },
+    {
+      "name": "Leon ve Lili",
+      "coins": 9699,
+      "estimatedNetKurus": 247131,
+      "estimatedNetTl": 2471.31,
+      "sourceSlug": "/tr/tiktok/hediyeler/leon-and-lili/"
+    },
+    {
+      "name": "Terazi Burcu",
+      "coins": 9999,
+      "estimatedNetKurus": 254775,
+      "estimatedNetTl": 2547.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/libra-star-sign/"
+    },
+    {
+      "name": "Akrep Burcu",
+      "coins": 9999,
+      "estimatedNetKurus": 254775,
+      "estimatedNetTl": 2547.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/scorpio-star-sign/"
+    },
+    {
+      "name": "Sultan Sofrası",
+      "coins": 9999,
+      "estimatedNetKurus": 254775,
+      "estimatedNetTl": 2547.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/sultans-table/"
+    },
+    {
+      "name": "Kristal Olta",
+      "coins": 10000,
+      "estimatedNetKurus": 254800,
+      "estimatedNetTl": 2548,
+      "sourceSlug": "/tr/tiktok/hediyeler/crystal-rod/"
+    },
+    {
+      "name": "Henry",
+      "coins": 10000,
+      "estimatedNetKurus": 254800,
+      "estimatedNetTl": 2548,
+      "sourceSlug": "/tr/tiktok/hediyeler/henry/"
+    },
+    {
+      "name": "Yıldızlar Arası",
+      "coins": 10000,
+      "estimatedNetKurus": 254800,
+      "estimatedNetTl": 2548,
+      "sourceSlug": "/tr/tiktok/hediyeler/interstellar/"
+    },
+    {
+      "name": "Gün Batımı Otoyolu",
+      "coins": 10000,
+      "estimatedNetKurus": 254800,
+      "estimatedNetTl": 2548,
+      "sourceSlug": "/tr/tiktok/hediyeler/sunset-speedway/"
+    },
+    {
+      "name": "Şahin",
+      "coins": 10999,
+      "estimatedNetKurus": 280255,
+      "estimatedNetTl": 2802.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/falcon/"
+    },
+    {
+      "name": "Doğrulanmış Aracı",
+      "coins": 10999,
+      "estimatedNetKurus": 280255,
+      "estimatedNetTl": 2802.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/verified-glider/"
+    },
+    {
+      "name": "Hot Rod'lar",
+      "coins": 12000,
+      "estimatedNetKurus": 305760,
+      "estimatedNetTl": 3057.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/hot-rods/"
+    },
+    {
+      "name": "Kırmızı Yıldırım",
+      "coins": 12000,
+      "estimatedNetKurus": 305760,
+      "estimatedNetTl": 3057.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/red-lightning-12000/"
+    },
+    {
+      "name": "Beyaz Kurt",
+      "coins": 12000,
+      "estimatedNetKurus": 305760,
+      "estimatedNetTl": 3057.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/white-wolf/"
+    },
+    {
+      "name": "Efsane Binici",
+      "coins": 12999,
+      "estimatedNetKurus": 331215,
+      "estimatedNetTl": 3312.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/legend-rider/"
+    },
+    {
+      "name": "Seviye Atlama Manzarası",
+      "coins": 12999,
+      "estimatedNetKurus": 331215,
+      "estimatedNetTl": 3312.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/level-up-spectacle/"
+    },
+    {
+      "name": "Gündüz Lansmanı",
+      "coins": 13999,
+      "estimatedNetKurus": 356695,
+      "estimatedNetTl": 3566.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/daylight-debut/"
+    },
+    {
+      "name": "Canavar Kamyon",
+      "coins": 14000,
+      "estimatedNetKurus": 356720,
+      "estimatedNetTl": 3567.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/monster-truck/"
+    },
+    {
+      "name": "Kristal Kalp",
+      "coins": 14999,
+      "estimatedNetKurus": 382175,
+      "estimatedNetTl": 3821.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/crystal-heart/"
+    },
+    {
+      "name": "Kralın Kanıtı",
+      "coins": 14999,
+      "estimatedNetKurus": 382175,
+      "estimatedNetTl": 3821.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/proof-of-the-king/"
+    },
+    {
+      "name": "Kar Ayı Şemsiyesi",
+      "coins": 14999,
+      "estimatedNetKurus": 382175,
+      "estimatedNetTl": 3821.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/snowmoon-parasol/"
+    },
+    {
+      "name": "Asya Çitası",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/arabian-cheetah/"
+    },
+    {
+      "name": "Siyah Kurt",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/black-wolf/"
+    },
+    {
+      "name": "Corgi's Happy Chuseok",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/corgis-happy-chuseok/"
+    },
+    {
+      "name": "DJ Zirvesi",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/dj-peak/"
+    },
+    {
+      "name": "Firelight Krallığı",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/firelight-kingdom/"
+    },
+    {
+      "name": "Gelecek Yolculuğu",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/future-journey/"
+    },
+    {
+      "name": "Legendary Aegis",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/legendary-aegis/"
+    },
+    {
+      "name": "Leopar",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/leopard/"
+    },
+    {
+      "name": "Bak! Meteor Yağmuru",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/look-meteor-shower/"
+    },
+    {
+      "name": "Parti Hiç Bitmesin",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/party-on-on/"
+    },
+    {
+      "name": "Piramitler",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/pyramids/"
+    },
+    {
+      "name": "Riyad",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/riyadh/"
+    },
+    {
+      "name": "Gül Nebulası",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/rosa-nebula/"
+    },
+    {
+      "name": "Tayvan Gece Pazarı",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/taiwan-night-market/"
+    },
+    {
+      "name": "Klasik Araba",
+      "coins": 15000,
+      "estimatedNetKurus": 382200,
+      "estimatedNetTl": 3822,
+      "sourceSlug": "/tr/tiktok/hediyeler/vintage-car/"
+    },
+    {
+      "name": "Stad",
+      "coins": 15999,
+      "estimatedNetKurus": 407655,
+      "estimatedNetTl": 4076.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/stadium/"
+    },
+    {
+      "name": "Beyaz Kaplan",
+      "coins": 15999,
+      "estimatedNetKurus": 407655,
+      "estimatedNetTl": 4076.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/white-tiger/"
+    },
+    {
+      "name": "Lunapark",
+      "coins": 17000,
+      "estimatedNetKurus": 433160,
+      "estimatedNetTl": 4331.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/amusement-park/"
+    },
+    {
+      "name": "Jet Arabası",
+      "coins": 17000,
+      "estimatedNetKurus": 433160,
+      "estimatedNetTl": 4331.6,
+      "sourceSlug": "/tr/tiktok/hediyeler/jet-car/"
+    },
+    {
+      "name": "Deniz Kabuğu Şatosu",
+      "coins": 18000,
+      "estimatedNetKurus": 458640,
+      "estimatedNetTl": 4586.4,
+      "sourceSlug": "/tr/tiktok/hediyeler/shell-castle/"
+    },
+    {
+      "name": "Zırh Dünyaya Karşı",
+      "coins": 18999,
+      "estimatedNetKurus": 484095,
+      "estimatedNetTl": 4840.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/rust-vs-world/"
+    },
+    {
+      "name": "Süper Otomobil",
+      "coins": 19000,
+      "estimatedNetKurus": 484120,
+      "estimatedNetTl": 4841.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/super-car/"
+    },
+    {
+      "name": "Aşk Uçuşu",
+      "coins": 19999,
+      "estimatedNetKurus": 509575,
+      "estimatedNetTl": 5095.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/fly-love/"
+    },
+    {
+      "name": "Maskeli Balo",
+      "coins": 19999,
+      "estimatedNetKurus": 509575,
+      "estimatedNetTl": 5095.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/masquerade-19999/"
+    },
+    {
+      "name": "TaiPei 101",
+      "coins": 19999,
+      "estimatedNetKurus": 509575,
+      "estimatedNetTl": 5095.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/taipei-101/"
+    },
+    {
+      "name": "Castle Fantasy",
+      "coins": 20000,
+      "estimatedNetKurus": 509600,
+      "estimatedNetTl": 5096,
+      "sourceSlug": "/tr/tiktok/hediyeler/castle-fantasy/"
+    },
+    {
+      "name": "Gyeongbokgung",
+      "coins": 20000,
+      "estimatedNetKurus": 509600,
+      "estimatedNetTl": 5096,
+      "sourceSlug": "/tr/tiktok/hediyeler/gyeongbokgung/"
+    },
+    {
+      "name": "Ayrıcalıklı Mekik",
+      "coins": 20000,
+      "estimatedNetKurus": 509600,
+      "estimatedNetTl": 5096,
+      "sourceSlug": "/tr/tiktok/hediyeler/premium-shuttle/"
+    },
+    {
+      "name": "TikTok Uzay Mekiği",
+      "coins": 20000,
+      "estimatedNetKurus": 509600,
+      "estimatedNetTl": 5096,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-shuttle/"
+    },
+    {
+      "name": "Seviye Gemisi",
+      "coins": 21000,
+      "estimatedNetKurus": 535080,
+      "estimatedNetTl": 5350.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/level-ship-21000/"
+    },
+    {
+      "name": "Pop Off",
+      "coins": 21000,
+      "estimatedNetKurus": 535080,
+      "estimatedNetTl": 5350.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/pop-off/"
+    },
+    {
+      "name": "Ay Çocuğu",
+      "coins": 21000,
+      "estimatedNetKurus": 535080,
+      "estimatedNetTl": 5350.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/the-moon-boy/"
+    },
+    {
+      "name": "Su Kuklası",
+      "coins": 21000,
+      "estimatedNetKurus": 535080,
+      "estimatedNetTl": 5350.8,
+      "sourceSlug": "/tr/tiktok/hediyeler/water-puppetry/"
+    },
+    {
+      "name": "Siren Aryası",
+      "coins": 22500,
+      "estimatedNetKurus": 573300,
+      "estimatedNetTl": 5733,
+      "sourceSlug": "/tr/tiktok/hediyeler/sirens-aria/"
+    },
+    {
+      "name": "Sonsuz Kalp",
+      "coins": 23999,
+      "estimatedNetKurus": 611495,
+      "estimatedNetTl": 6114.95,
+      "sourceSlug": "/tr/tiktok/hediyeler/infinite-heart/"
+    },
+    {
+      "name": "Güllü Araba",
+      "coins": 25000,
+      "estimatedNetKurus": 637000,
+      "estimatedNetTl": 6370,
+      "sourceSlug": "/tr/tiktok/hediyeler/rose-carriage/"
+    },
+    {
+      "name": "Adam'ın Hayali",
+      "coins": 25999,
+      "estimatedNetKurus": 662455,
+      "estimatedNetTl": 6624.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/adams-dream/"
+    },
+    {
+      "name": "Anka kuşu",
+      "coins": 25999,
+      "estimatedNetKurus": 662455,
+      "estimatedNetTl": 6624.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/phoenix/"
+    },
+    {
+      "name": "Kardan Doğan Rin",
+      "coins": 25999,
+      "estimatedNetKurus": 662455,
+      "estimatedNetTl": 6624.55,
+      "sourceSlug": "/tr/tiktok/hediyeler/rin-the-snowborn/"
+    },
+    {
+      "name": "Ejderha Alevi",
+      "coins": 26999,
+      "estimatedNetKurus": 687935,
+      "estimatedNetTl": 6879.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/dragon-flame/"
+    },
+    {
+      "name": "Aslan",
+      "coins": 29999,
+      "estimatedNetKurus": 764375,
+      "estimatedNetTl": 7643.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/lion/"
+    },
+    {
+      "name": "CANLI Yayın Efsaneleri",
+      "coins": 29999,
+      "estimatedNetKurus": 764375,
+      "estimatedNetTl": 7643.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/live-legends/"
+    },
+    {
+      "name": "Topluluk Efsaneleri",
+      "coins": 30000,
+      "estimatedNetKurus": 764400,
+      "estimatedNetTl": 7644,
+      "sourceSlug": "/tr/tiktok/hediyeler/community-legends/"
+    },
+    {
+      "name": "Sihirli Olta",
+      "coins": 30000,
+      "estimatedNetKurus": 764400,
+      "estimatedNetTl": 7644,
+      "sourceSlug": "/tr/tiktok/hediyeler/magic-rod/"
+    },
+    {
+      "name": "Leon ve Aslan",
+      "coins": 34000,
+      "estimatedNetKurus": 866320,
+      "estimatedNetTl": 8663.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/leon-and-lion/"
+    },
+    {
+      "name": "Zeus",
+      "coins": 34000,
+      "estimatedNetKurus": 866320,
+      "estimatedNetTl": 8663.2,
+      "sourceSlug": "/tr/tiktok/hediyeler/zeus/"
+    },
+    {
+      "name": "TikTok Universe+",
+      "coins": 34999,
+      "estimatedNetKurus": 891775,
+      "estimatedNetTl": 8917.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-universe-34999/"
+    },
+    {
+      "name": "Savaşan Şahin",
+      "coins": 39999,
+      "estimatedNetKurus": 1019175,
+      "estimatedNetTl": 10191.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/thunder-falcon/"
+    },
+    {
+      "name": "TikTok Stars",
+      "coins": 39999,
+      "estimatedNetKurus": 1019175,
+      "estimatedNetTl": 10191.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-stars/"
+    },
+    {
+      "name": "Ateş Anka kuşu",
+      "coins": 41999,
+      "estimatedNetKurus": 1070135,
+      "estimatedNetTl": 10701.35,
+      "sourceSlug": "/tr/tiktok/hediyeler/fire-phoenix/"
+    },
+    {
+      "name": "Kanatlı At",
+      "coins": 42999,
+      "estimatedNetKurus": 1095615,
+      "estimatedNetTl": 10956.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/pegasus/"
+    },
+    {
+      "name": "Yuki'nin Nöbeti",
+      "coins": 42999,
+      "estimatedNetKurus": 1095615,
+      "estimatedNetTl": 10956.15,
+      "sourceSlug": "/tr/tiktok/hediyeler/yukis-vigilance/"
+    },
+    {
+      "name": "TikTok Universe",
+      "coins": 44999,
+      "estimatedNetKurus": 1146575,
+      "estimatedNetTl": 11465.75,
+      "sourceSlug": "/tr/tiktok/hediyeler/tiktok-universe-44999/"
+    }
+  ]
+}
