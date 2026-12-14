@@ -19,4 +19,17 @@ describe('sunucu yapılandırması', () => {
   it('API anahtarı olmadan da yapılandırma yüklenir', () => {
     expect(loadConfig({}).eulerApiKey).toBeUndefined();
   });
+
+  it('TikTok sağlayıcısını seçer (varsayılan tiklive)', () => {
+    expect(loadConfig({}).tiktokProvider).toBe('tiklive');
+    expect(loadConfig({ TIKTOK_PROVIDER: 'tokio-connector' }).tiktokProvider).toBe(
+      'tokio-connector',
+    );
+    expect(() => loadConfig({ TIKTOK_PROVIDER: 'bilinmeyen' })).toThrow(/TIKTOK_PROVIDER/);
+  });
+
+  it('ttwid çerezini kırpar, boşsa tanımsız bırakır', () => {
+    expect(loadConfig({ TIKTOK_TTWID: '  abc  ' }).tiktokTtwid).toBe('abc');
+    expect(loadConfig({ TIKTOK_TTWID: '   ' }).tiktokTtwid).toBeUndefined();
+  });
 });

@@ -39,13 +39,33 @@ export function toRawGiftEvent(event: {
 /** Effect nedeni (Cause) veya sıradan hatadan okunabilir bir hata mesajı çıkarır. */
 export function describeTikLiveError(error: unknown): string {
   const value = Cause.isCause(error) ? Cause.squash(error) : error;
-  if (value instanceof Error) return value.message;
-  if (typeof value === 'object' && value !== null && 'message' in value) {
-    const message = (value as { message?: unknown }).message;
-    if (typeof message === 'string' && message) return message;
+  const tag =
+    typeof value === 'object' && value !== null && '_tag' in value
+      ? (value as { _tag?: unknown })._tag
+      : null;
+  switch (tag) {
+    case 'UserOffline':
+      return 'Kullanıcı şu anda canlı yayında değil.';
+    case 'UserNotFound':
+      return 'TikTok kullanıcısı bulunamadı; kullanıcı adı yanlış olabilir.';
+    case 'ReconnectFailed':
+      return 'Yeniden bağlanma denemeleri tükendi.';
+    case 'SocketOpenFailed':
+      return `TikTok bağlantısı kurulamadı: ${messageOf(value) ?? 'soket açılamadı'}`;
+    case 'TikTokRequestError':
+      return `TikTok isteği başarısız: ${messageOf(value) ?? 'bilinmeyen hata'}`;
   }
+  if (value instanceof Error) return value.message;
+  const message = messageOf(value);
+  if (message) return message;
   if (typeof value === 'string' && value) return value;
   return 'bilinmeyen bağlantı hatası';
+}
+
+function messageOf(value: unknown): string | null {
+  if (typeof value !== 'object' || value === null || !('message' in value)) return null;
+  const message = (value as { message?: unknown }).message;
+  return typeof message === 'string' && message ? message : null;
 }
 
 export interface TikLiveConnectorOptions {
@@ -186,13 +206,16 @@ export class TikLiveProvider implements TikTokProvider {
                 break;
               }
               if (event.reason === 'streamEnd' || event.reason === 'offline') {
+                if (event.reason === 'streamEnd') this.#metric({ type: 'stream-end' });
                 this.#metric({ type: 'disconnected' });
                 this.#setStatus({
                   state: 'disconnected',
                   roomId: null,
                   reconnectAttempt: null,
                   lastError:
-                    event.reason === 'offline' ? 'Kullanıcı canlı yayında değil.' : 'Yayın sona erdi.',
+                    event.reason === 'offline'
+                      ? 'Kullanıcı canlı yayında değil.'
+                      : 'Yayın sona erdi.',
                 });
                 break;
               }

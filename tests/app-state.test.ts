@@ -99,4 +99,26 @@ describe('AppState ve yerel depolama', () => {
     // Test sayacı TL toplamına etki etmez.
     expect(state.getTestTick()).toBe(2);
   });
+
+  it('çökme sonrası eksik hediyeyi günlükten kurtarır', async () => {
+    const state = await AppState.load(storage);
+    await state.recordGift(testGift());
+
+    // Çökme benzetimi: günlüğe yazıldı ama oturum özeti güncellenemedi.
+    await storage.journal.append(
+      testGift({
+        id: 'test-msg-2',
+        userId: 'user-2',
+        userName: 'İkinci Kullanıcı',
+        totalKurus: 450,
+        receivedAt: new Date(Date.now() + 1000).toISOString(),
+      }),
+    );
+
+    const reloaded = await AppState.load(storage);
+    const session = reloaded.getSession();
+    expect(session.giftCount).toBe(2);
+    expect(session.totalKurus).toBe(1450);
+    expect(session.gifters['user-2']?.totalKurus).toBe(450);
+  });
 });

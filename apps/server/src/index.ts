@@ -1,6 +1,7 @@
 import { readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { loadEnvFile } from 'node:process';
+import { fileURLToPath } from 'node:url';
 
 import { buildAdminServer } from './app/admin-server.js';
 import { buildPublicServer } from './app/public-server.js';
@@ -17,7 +18,8 @@ import { acquireInstanceLock, InstanceLockError } from './util/single-instance-l
 
 async function main(): Promise<void> {
   try {
-    loadEnvFile();
+    // Proje kökündeki .env; sunucu apps/server içinden başlatılsa da bulunur.
+    loadEnvFile(fileURLToPath(new URL('../../../.env', import.meta.url)));
   } catch {
     // .env yoksa ortam değişkenleriyle devam et.
   }
@@ -88,6 +90,16 @@ async function main(): Promise<void> {
           }),
     onStatus: (status) => state.setConnectionStatus(status),
     onMetrics: (metrics) => state.setConnectionMetrics(metrics),
+    onStreamEnd: () => {
+      state
+        .resetSession('stream_ended')
+        .then(() => {
+          console.log('Yayın sona erdi; oturum arşivlendi ve toplamlar sıfırlandı.');
+        })
+        .catch((error: unknown) => {
+          console.error('Yayın sonunda oturum sıfırlanamadı:', error);
+        });
+    },
     onGift: (gift) => {
       state.processGift(gift, 'live').catch((error: unknown) => {
         console.error('Hediye işlenemedi:', error);

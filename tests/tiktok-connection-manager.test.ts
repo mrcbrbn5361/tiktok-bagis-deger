@@ -276,6 +276,26 @@ describe('TikTok bağlantı yöneticisi', () => {
     });
     expect(history.length).toBeGreaterThan(0);
   });
+
+  it('yayın sonu metriğini onStreamEnd ile bildirir', async () => {
+    const handlerList: TikTokProviderHandlers[] = [];
+    let streamEnds = 0;
+    const manager = new TikTokConnectionManager({
+      createProvider: (handlers) => {
+        handlerList.push(handlers);
+        return new FakeProvider(handlers);
+      },
+      onStreamEnd: () => {
+        streamEnds += 1;
+      },
+      onGift: () => {},
+    });
+
+    await manager.start('user');
+    handlerList[0]!.onMetric({ type: 'stream-end' });
+
+    expect(streamEnds).toBe(1);
+  });
 });
 
 async function waitFor<T>(get: () => T | undefined): Promise<T> {

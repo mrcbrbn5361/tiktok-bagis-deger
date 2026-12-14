@@ -152,10 +152,33 @@ export class AppState extends EventEmitter<AppStateEventMap> {
   }
 
   async #recoverInterruptedSession(): Promise<void> {
-    // session.json zaten kalıcıdır; beklenmedik kapanma sonrası mevcut oturum
-    // olduğu gibi yüklenir (kurtarma). Oturum yalnızca manuel sıfırlamada arşivlenir.
-    // Eski yarım kalmış bozuk durumlar loadOrDefault() tarafından zaten güvenli hale getirilir.
-    return;
+    // session.json her hediyede yazılır; günlük ise ondan önce yazıldığı için
+    // çökme anında tek bir hediye özette eksik kalabilir. Günlük oturumdan
+    // ileriyse oturumu günlükten yeniden kur.
+    let events: GiftEvent[];
+    try {
+      events = await this.#storage.journal.readAll();
+    } catch {
+      return;
+    }
+    const startedAt = Date.parse(this.#session.startedAt);
+    const relevant = events.filter((event) => {
+      const at = Date.parse(event.receivedAt);
+      return !Number.isFinite(startedAt) || !Number.isFinite(at) || at >= startedAt;
+    });
+    if (relevant.length <= this.#session.giftCount) return;
+    const missing = relevant.length - this.#session.giftCount;
+
+    let rebuilt: SessionSummary = {
+      ...createDefaultSession(this.#session.startedAt),
+      id: this.#session.id,
+    };
+    for (const event of relevant) {
+      rebuilt = applyGiftToSession(rebuilt, event);
+    }
+    await this.#storage.session.write(rebuilt);
+    this.#session = rebuilt;
+    console.warn(`Oturum günlükten kurtarıldı: ${missing} eksik hediye tamamlandı.`);
   }
 
   async #archiveCurrentSession(
@@ -632,7 +655,6 @@ export class AppState extends EventEmitter<AppStateEventMap> {
   ): void {
     const at = next.updatedAt;
     const pm = this.#persistentMetrics;
-    const totals = { ...pm.totals };
     let changed = false;
 
     const pushHistory = (
@@ -722,7 +744,6 @@ export class AppState extends EventEmitter<AppStateEventMap> {
       changed = true;
     }
 
-    pm.totals = totals;
     if (changed) {
       pm.updatedAt = at;
       this.#metricsDirty = true;

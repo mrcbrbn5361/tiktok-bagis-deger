@@ -167,7 +167,7 @@ export class SessionArchiveRepository {
       throw error;
     }
     const records: SessionArchiveSummary[] = [];
-    for (const name of names.filter((n) => n.endsWith('.json')).slice(-MAX_ARCHIVES_LIST)) {
+    for (const name of names.filter((n) => n.endsWith('.json'))) {
       try {
         const raw = await readFile(join(this.#dir, name), 'utf8');
         const record = parseSessionArchiveRecord(JSON.parse(raw), name);
@@ -177,6 +177,6 @@ export class SessionArchiveRepository {
       }
     }
     records.sort((a, b) => Date.parse(b.startedAt) - Date.parse(a.startedAt));
-    return records;
+    return records.slice(0, MAX_ARCHIVES_LIST);
   }
 }

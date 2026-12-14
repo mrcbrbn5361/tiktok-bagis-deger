@@ -238,6 +238,7 @@ export class TokioConnectorProvider implements TikTokProvider {
     });
 
     this.#listen(connection, 'streamEnd', ({ action }) => {
+      this.#metric({ type: 'stream-end' });
       this.#metric({ type: 'disconnected' });
       this.#setStatus({
         state: 'disconnected',

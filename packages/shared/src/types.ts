@@ -176,7 +176,8 @@ export interface CloudflareTunnelStatus {
   updatedAt: IsoTimestamp;
 }
 
-export type SessionEndReason = 'manual_reset' | 'app_shutdown' | 'recovered' | 'unknown';
+export type SessionEndReason =
+  'manual_reset' | 'app_shutdown' | 'recovered' | 'stream_ended' | 'unknown';
 
 export interface SessionGiftBreakdownItem {
   giftId: string;

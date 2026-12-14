@@ -293,7 +293,7 @@ export function parseSessionArchiveRecord(
   if (value.version !== 1) invalid(file, 'version 1 olmalı');
   const session = parseSessionSummary(value.session, `${file}.session`);
   const endReasonRaw = value.endReason;
-  const allowed = new Set(['manual_reset', 'app_shutdown', 'recovered', 'unknown']);
+  const allowed = new Set(['manual_reset', 'app_shutdown', 'recovered', 'stream_ended', 'unknown']);
   const endReason =
     typeof endReasonRaw === 'string' && allowed.has(endReasonRaw)
       ? (endReasonRaw as import('@tiktok-gift-counter/shared').SessionEndReason)

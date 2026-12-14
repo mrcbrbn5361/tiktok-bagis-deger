@@ -8,6 +8,7 @@ export type TikTokMetricEvent =
   | { type: 'connected'; reconnected: boolean; at: string }
   | { type: 'reconnect-attempt'; attempt: number }
   | { type: 'error'; code: string | null; message: string }
+  | { type: 'stream-end' }
   | { type: 'disconnected' };
 
 const SIGN_ERROR_CODES = new Set(['SIGN_FAILED', 'RATE_LIMITED', 'PREMIUM_REQUIRED']);
@@ -57,6 +58,9 @@ export class ConnectionMetricsTracker {
         if (event.code !== null && SIGN_ERROR_CODES.has(event.code)) this.#signErrors += 1;
         break;
       }
+      case 'stream-end':
+        // Yayın bitti: oturum sıfırlama dinleyicisi bu olayı ayrıca ele alır.
+        break;
       case 'disconnected':
         this.#closeActive(now);
         break;

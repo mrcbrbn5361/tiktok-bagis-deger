@@ -20,6 +20,8 @@ export interface TikTokConnectionManagerOptions {
   onStatus?: (status: TikTokConnectionStatus) => void;
   /** Her metrik değişiminde çağrılır. */
   onMetrics?: (metrics: TikTokConnectionMetrics) => void;
+  /** Canlı yayın sona erdiğinde bir kez çağrılır (oturumu arşivleyip sıfırlamak için). */
+  onStreamEnd?: () => void;
   /** Hediye olayları buradan hediye motoruna gider. */
   onGift: (gift: RawGiftEvent) => void;
 }
@@ -94,6 +96,7 @@ export class TikTokConnectionManager {
         onMetric: (event) => {
           this.#metrics.record(event);
           this.#publishMetrics();
+          if (event.type === 'stream-end') this.#options.onStreamEnd?.();
         },
       });
       this.#provider = provider;

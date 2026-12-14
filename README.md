@@ -4,10 +4,12 @@ TikTok LIVE yayınlarındaki hediyeleri algılayıp kullanıcı tanımlı TL de�
 hesaplayan ve TikTok LIVE Studio üzerinde overlay olarak gösteren ücretsiz,
 yerel çalışan bir uygulama.
 
-> **Durum: FAZ 5.3 (kalıcı metrikler + oturum arşivi + dayanıklılık) uygulandı; gerçek TikTok LIVE testi bekleniyor.**
-> Bağlantı admin panelinden başlatılır ve kesilir. Quick Tunnel gerçek bir HTTPS adresiyle
-> doğrulanmıştı; gerçek hediye olayı hâlâ gözlemlenmedi. Ayrıntılar:
-> [`docs/faz5-3-kalici-veri-ve-dayaniklilik.md`](docs/faz5-3-kalici-veri-ve-dayaniklilik.md).
+> **Durum: FAZ 6.1 - gerçek TikTok LIVE hediye testi başarılı.**
+> Bağlantı admin panelinden başlatılır ve kesilir; varsayılan sağlayıcı `tiklive`
+> (ücretsiz, üçüncü taraf imzalama servisi kullanmaz). Yayın sona erdiğinde oturum
+> arşivlenir ve toplamlar sıfırlanır. Ayrıntılar:
+> [`docs/faz5-3-kalici-veri-ve-dayaniklilik.md`](docs/faz5-3-kalici-veri-ve-dayaniklilik.md)
+> ve [`docs/FAZ-6.1-LIVE-OBSERVATION-RUNBOOK.md`](docs/FAZ-6.1-LIVE-OBSERVATION-RUNBOOK.md).
 
 ## Ücretsiz kullanım notu
 
@@ -39,6 +41,17 @@ npm start
 
 Overlay adresi token içerir ve admin panelinde gösterilir. Token olmadan overlay
 erişimi reddedilir.
+
+## TikTok bağlantısı ve yapılandırma
+
+Ortam değişkenleri proje kökündeki `.env` dosyasından okunur (bkz. `.env.example`).
+
+- Varsayılan sağlayıcı `tiklive`'dir: üçüncü taraf imzalama servisi kullanmaz.
+  `TIKTOK_PROVIDER=tokio-connector` ile Euler Stream tabanlı sağlayıcıya dönülebilir.
+- Bazı ağlarda TikTok anonim `ttwid` çerezi vermez (WAF doğrulaması). Tarayıcıdan
+  alınan anonim değer `TIKTOK_TTWID` ile verilebilir. Bu bir hesap çerezi değildir.
+- Yayın sona erdiğinde oturum otomatik arşivlenir ve toplam bağış sıfırlanır; bir
+  sonraki yayın 0 TL'den başlar. Panelden manuel sıfırlama da yapılabilir.
 
 ## Cloudflare Quick Tunnel
 
